@@ -1,0 +1,227 @@
+{
+  "extName": {
+    "message": "Clarity for Facebook : masquer pubs & Reels"
+  },
+  "extDescription": {
+    "message": "Masquez sur Facebook les pubs, suggestions, Reels et groupes non rejoints, pour mieux voir vos amis."
+  },
+  "langCode": {
+    "message": "fr"
+  },
+  "textDirection": {
+    "message": "ltr"
+  },
+  "masterLabel": {
+    "message": "Nettoyer mon fil"
+  },
+  "on": {
+    "message": "Activé"
+  },
+  "off": {
+    "message": "Désactivé"
+  },
+  "hiddenOne": {
+    "message": "élément masqué sur cette page"
+  },
+  "hiddenOther": {
+    "message": "éléments masqués sur cette page"
+  },
+  "offStatus": {
+    "message": "Rien n’est masqué pour l’instant."
+  },
+  "nothingYet": {
+    "message": "Rien n’a encore été masqué sur cette page."
+  },
+  "notFacebook": {
+    "message": "Le compteur s’affiche sur Facebook. Vous y êtes déjà ? Actualisez la page."
+  },
+  "openFacebook": {
+    "message": "Ouvrir Facebook"
+  },
+  "groupAds": {
+    "message": "Publicités"
+  },
+  "sponsored": {
+    "message": "Publications sponsorisées"
+  },
+  "rightColumn": {
+    "message": "Publicités de la colonne de droite"
+  },
+  "marketplace": {
+    "message": "Publicités Marketplace"
+  },
+  "searchAds": {
+    "message": "Publicités dans la recherche"
+  },
+  "suggested": {
+    "message": "Publications suggérées"
+  },
+  "people": {
+    "message": "Personnes que vous connaissez peut-être"
+  },
+  "groups": {
+    "message": "Suggestions de groupes"
+  },
+  "stories": {
+    "message": "Stories"
+  },
+  "reels": {
+    "message": "Reels dans le fil et les menus"
+  },
+  "beta": {
+    "message": "Bêta"
+  },
+  "betaHint": {
+    "message": "En cours de test : certaines peuvent passer."
+  },
+  "mutedTitle": {
+    "message": "Mots masqués"
+  },
+  "mutedHint": {
+    "message": "Les publications qui les contiennent sont masquées."
+  },
+  "mutedPlaceholder": {
+    "message": "Mot ou expression"
+  },
+  "add": {
+    "message": "Ajouter"
+  },
+  "removeWord": {
+    "message": "Retirer « $1 »"
+  },
+  "reveal": {
+    "message": "Afficher les éléments masqués"
+  },
+  "revealHint": {
+    "message": "En plus pâle, avec un contour."
+  },
+  "friendsFeed": {
+    "message": "Fil Amis"
+  },
+  "reportAd": {
+    "message": "Signaler une pub non masquée"
+  },
+  "settings": {
+    "message": "Paramètres"
+  },
+  "back": {
+    "message": "Retour"
+  },
+  "exportSettings": {
+    "message": "Exporter les paramètres"
+  },
+  "importSettings": {
+    "message": "Importer des paramètres"
+  },
+  "resetSettings": {
+    "message": "Réinitialiser les paramètres"
+  },
+  "resetQuestion": {
+    "message": "Réinitialiser tous les paramètres, les mots masqués et le total des éléments masqués ?"
+  },
+  "reset": {
+    "message": "Réinitialiser"
+  },
+  "cancel": {
+    "message": "Annuler"
+  },
+  "exported": {
+    "message": "Paramètres exportés."
+  },
+  "exportFailed": {
+    "message": "Échec de l’exportation. Réessayez."
+  },
+  "imported": {
+    "message": "Paramètres importés."
+  },
+  "importFailed": {
+    "message": "Échec de l’importation. Choisissez un fichier de paramètres Clarity."
+  },
+  "resetDone": {
+    "message": "Paramètres réinitialisés."
+  },
+  "saveFailed": {
+    "message": "Impossible d’enregistrer ce changement. Réessayez."
+  },
+  "syncNote": {
+    "message": "Les paramètres peuvent être synchronisés via votre compte de navigateur."
+  },
+  "notAffiliated": {
+    "message": "Sans affiliation avec Meta."
+  },
+  "version": {
+    "message": "Version $1"
+  },
+  "sourceCode": {
+    "message": "Code source"
+  },
+  "groupFeed": {
+    "message": "Fil d’actualité"
+  },
+  "groupGroups": {
+    "message": "Groupes"
+  },
+  "groupFriends": {
+    "message": "Amis"
+  },
+  "groupReels": {
+    "message": "Reels"
+  },
+  "unjoinedGroups": {
+    "message": "Publications de groupes dont vous n’êtes pas membre"
+  },
+  "friendRequests": {
+    "message": "Invitations à devenir amis"
+  },
+  "blockReels": {
+    "message": "Bloquer la page Reels"
+  },
+  "blockReelsHint": {
+    "message": "Vous pouvez toujours choisir d’en regarder un."
+  },
+  "reelsBlocked": {
+    "message": "Clarity a bloqué la page Reels."
+  },
+  "reelsWatchOne": {
+    "message": "Regarder celui-ci"
+  },
+  "reelsGoHome": {
+    "message": "Aller à l’accueil"
+  },
+  "retrying": {
+    "message": "Impossible de lire les paramètres. Nouvel essai…"
+  },
+  "groupMore": {
+    "message": "Plus"
+  },
+  "cleanLinks": {
+    "message": "Ouvrir les liens directement"
+  },
+  "cleanLinksHint": {
+    "message": "Sans redirection ni suivi de Facebook, ni page d’alerte pour les liens dangereux."
+  },
+  "metaAI": {
+    "message": "Raccourcis Meta AI"
+  },
+  "allTime": {
+    "message": "Masqués depuis le $2 : $1"
+  },
+  "languageNote": {
+    "message": "Les pubs peuvent ne pas être reconnues dans cette langue."
+  },
+  "appName": {
+    "message": "Clarity for Facebook"
+  },
+  "supportProject": {
+    "message": "Soutenir le projet"
+  },
+  "rateClarity": {
+    "message": "Noter Clarity"
+  },
+  "ratePrompt": {
+    "message": "Clarity a masqué $1 éléments pour vous. Voulez-vous la noter ?"
+  },
+  "noThanks": {
+    "message": "Non merci"
+  }
+}

@@ -1,0 +1,227 @@
+{
+  "extName": {
+    "message": "Clarity for Facebook: Ẩn quảng cáo & Reels"
+  },
+  "extDescription": {
+    "message": "Ẩn quảng cáo, bài gợi ý, Reels và bài từ nhóm chưa tham gia trên Facebook, để thấy bạn bè nhiều hơn."
+  },
+  "langCode": {
+    "message": "vi"
+  },
+  "textDirection": {
+    "message": "ltr"
+  },
+  "masterLabel": {
+    "message": "Dọn bảng tin"
+  },
+  "on": {
+    "message": "Bật"
+  },
+  "off": {
+    "message": "Tắt"
+  },
+  "hiddenOne": {
+    "message": "mục đã ẩn trên trang này"
+  },
+  "hiddenOther": {
+    "message": "mục đã ẩn trên trang này"
+  },
+  "offStatus": {
+    "message": "Đang không ẩn nội dung nào."
+  },
+  "nothingYet": {
+    "message": "Trang này chưa có gì bị ẩn."
+  },
+  "notFacebook": {
+    "message": "Mở tab Facebook để xem số mục đã ẩn. Đang mở rồi? Hãy tải lại trang."
+  },
+  "openFacebook": {
+    "message": "Mở Facebook"
+  },
+  "groupAds": {
+    "message": "Quảng cáo"
+  },
+  "sponsored": {
+    "message": "Bài viết được tài trợ"
+  },
+  "rightColumn": {
+    "message": "Quảng cáo ở cột phải"
+  },
+  "marketplace": {
+    "message": "Quảng cáo trên Marketplace"
+  },
+  "searchAds": {
+    "message": "Quảng cáo trong kết quả tìm kiếm"
+  },
+  "suggested": {
+    "message": "Bài viết được gợi ý"
+  },
+  "people": {
+    "message": "Những người bạn có thể biết"
+  },
+  "groups": {
+    "message": "Gợi ý nhóm"
+  },
+  "stories": {
+    "message": "Tin"
+  },
+  "reels": {
+    "message": "Reels trên bảng feed và menu"
+  },
+  "beta": {
+    "message": "Thử nghiệm"
+  },
+  "betaHint": {
+    "message": "Đang thử nghiệm, có thể bỏ sót."
+  },
+  "mutedTitle": {
+    "message": "Từ khóa bị ẩn"
+  },
+  "mutedHint": {
+    "message": "Bài viết có những từ này sẽ bị ẩn."
+  },
+  "mutedPlaceholder": {
+    "message": "Từ hoặc cụm từ"
+  },
+  "add": {
+    "message": "Thêm"
+  },
+  "removeWord": {
+    "message": "Xóa “$1”"
+  },
+  "reveal": {
+    "message": "Hiện nội dung đã ẩn"
+  },
+  "revealHint": {
+    "message": "Hiện mờ và có đường viền."
+  },
+  "friendsFeed": {
+    "message": "Bảng feed Bạn bè"
+  },
+  "reportAd": {
+    "message": "Báo quảng cáo bị sót"
+  },
+  "settings": {
+    "message": "Cài đặt"
+  },
+  "back": {
+    "message": "Quay lại"
+  },
+  "exportSettings": {
+    "message": "Xuất cài đặt"
+  },
+  "importSettings": {
+    "message": "Nhập cài đặt"
+  },
+  "resetSettings": {
+    "message": "Khôi phục mặc định"
+  },
+  "resetQuestion": {
+    "message": "Khôi phục mọi cài đặt, xóa từ khóa bị ẩn và đặt lại tổng số mục đã ẩn?"
+  },
+  "reset": {
+    "message": "Khôi phục"
+  },
+  "cancel": {
+    "message": "Hủy"
+  },
+  "exported": {
+    "message": "Đã xuất cài đặt."
+  },
+  "exportFailed": {
+    "message": "Không xuất được. Hãy thử lại."
+  },
+  "imported": {
+    "message": "Đã nhập cài đặt."
+  },
+  "importFailed": {
+    "message": "Không nhập được. Hãy chọn tệp cài đặt của Clarity."
+  },
+  "resetDone": {
+    "message": "Đã khôi phục mặc định."
+  },
+  "saveFailed": {
+    "message": "Không lưu được thay đổi. Hãy thử lại."
+  },
+  "syncNote": {
+    "message": "Cài đặt có thể được đồng bộ qua tài khoản trình duyệt."
+  },
+  "notAffiliated": {
+    "message": "Không liên kết với Meta."
+  },
+  "version": {
+    "message": "Phiên bản $1"
+  },
+  "sourceCode": {
+    "message": "Mã nguồn"
+  },
+  "groupFeed": {
+    "message": "Bảng feed"
+  },
+  "groupGroups": {
+    "message": "Nhóm"
+  },
+  "groupFriends": {
+    "message": "Bạn bè"
+  },
+  "groupReels": {
+    "message": "Reels"
+  },
+  "unjoinedGroups": {
+    "message": "Bài từ nhóm bạn chưa tham gia"
+  },
+  "friendRequests": {
+    "message": "Lời mời kết bạn"
+  },
+  "blockReels": {
+    "message": "Chặn trang Reels"
+  },
+  "blockReelsHint": {
+    "message": "Bạn vẫn có thể chọn xem một video."
+  },
+  "reelsBlocked": {
+    "message": "Clarity đã chặn trang Reels."
+  },
+  "reelsWatchOne": {
+    "message": "Xem video này"
+  },
+  "reelsGoHome": {
+    "message": "Về trang chủ"
+  },
+  "retrying": {
+    "message": "Chưa đọc được cài đặt. Đang thử lại…"
+  },
+  "groupMore": {
+    "message": "Khác"
+  },
+  "cleanLinks": {
+    "message": "Mở liên kết trực tiếp"
+  },
+  "cleanLinksHint": {
+    "message": "Bỏ chuyển hướng, theo dõi và cả trang cảnh báo liên kết nguy hiểm của Facebook."
+  },
+  "metaAI": {
+    "message": "Lối tắt Meta AI"
+  },
+  "allTime": {
+    "message": "Đã ẩn $1 mục từ $2"
+  },
+  "languageNote": {
+    "message": "Có thể không nhận ra quảng cáo trong ngôn ngữ của trang này."
+  },
+  "appName": {
+    "message": "Clarity for Facebook"
+  },
+  "supportProject": {
+    "message": "Ủng hộ dự án"
+  },
+  "rateClarity": {
+    "message": "Đánh giá Clarity"
+  },
+  "ratePrompt": {
+    "message": "Clarity đã ẩn $1 mục giúp bạn. Bạn đánh giá tiện ích nhé?"
+  },
+  "noThanks": {
+    "message": "Không, cảm ơn"
+  }
+}

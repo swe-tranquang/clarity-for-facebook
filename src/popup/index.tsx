@@ -1,33 +1,11 @@
-import React from 'react';
 import { createRoot } from 'react-dom/client';
 import { Popup } from './components/Popup';
+import { t } from './i18n';
 import './styles.css';
 
-/**
- * Initialize popup React application
- */
-function initPopup() {
-  const container = document.getElementById('root');
+document.documentElement.lang = t('langCode');
+document.documentElement.dir = t('textDirection');
+document.title = t('appName');
 
-  if (container) {
-    try {
-      const root = createRoot(container);
-      root.render(
-        <React.StrictMode>
-          <Popup />
-        </React.StrictMode>
-      );
-    } catch (error) {
-      console.error('[Popup] ❌ Error during React initialization:', error);
-    }
-  } else {
-    console.error('[Popup] ❌ Root element not found!');
-  }
-}
-
-// Wait for DOM to be ready
-if (document.readyState === 'loading') {
-  document.addEventListener('DOMContentLoaded', initPopup);
-} else {
-  initPopup();
-}
+const root = document.getElementById('root');
+if (root) createRoot(root).render(<Popup />);

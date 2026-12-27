@@ -1,0 +1,227 @@
+{
+  "extName": {
+    "message": "Clarity for Facebook: oculta anuncios y Reels"
+  },
+  "extDescription": {
+    "message": "Oculta en Facebook anuncios, sugerencias, Reels y grupos en los que no estás, y ve más a tus amigos."
+  },
+  "langCode": {
+    "message": "es"
+  },
+  "textDirection": {
+    "message": "ltr"
+  },
+  "masterLabel": {
+    "message": "Limpiar mi feed"
+  },
+  "on": {
+    "message": "Activado"
+  },
+  "off": {
+    "message": "Desactivado"
+  },
+  "hiddenOne": {
+    "message": "elemento oculto en esta página"
+  },
+  "hiddenOther": {
+    "message": "elementos ocultos en esta página"
+  },
+  "offStatus": {
+    "message": "No se está ocultando nada."
+  },
+  "nothingYet": {
+    "message": "Aún no hay nada oculto en esta página."
+  },
+  "notFacebook": {
+    "message": "El recuento aparece en pestañas de Facebook. ¿Ya estás ahí? Recarga la página."
+  },
+  "openFacebook": {
+    "message": "Abrir Facebook"
+  },
+  "groupAds": {
+    "message": "Anuncios"
+  },
+  "sponsored": {
+    "message": "Publicaciones con publicidad"
+  },
+  "rightColumn": {
+    "message": "Anuncios de la columna derecha"
+  },
+  "marketplace": {
+    "message": "Anuncios de Marketplace"
+  },
+  "searchAds": {
+    "message": "Anuncios en las búsquedas"
+  },
+  "suggested": {
+    "message": "Publicaciones sugeridas"
+  },
+  "people": {
+    "message": "Personas que quizá conozcas"
+  },
+  "groups": {
+    "message": "Grupos sugeridos"
+  },
+  "stories": {
+    "message": "Historias"
+  },
+  "reels": {
+    "message": "Reels en el feed y los menús"
+  },
+  "beta": {
+    "message": "Beta"
+  },
+  "betaHint": {
+    "message": "En pruebas: puede que se le escape alguno."
+  },
+  "mutedTitle": {
+    "message": "Palabras silenciadas"
+  },
+  "mutedHint": {
+    "message": "Se ocultan las publicaciones que las contengan."
+  },
+  "mutedPlaceholder": {
+    "message": "Palabra o frase"
+  },
+  "add": {
+    "message": "Añadir"
+  },
+  "removeWord": {
+    "message": "Quitar «$1»"
+  },
+  "reveal": {
+    "message": "Mostrar lo oculto"
+  },
+  "revealHint": {
+    "message": "Se ve atenuado y con un borde."
+  },
+  "friendsFeed": {
+    "message": "Feed de amigos"
+  },
+  "reportAd": {
+    "message": "Avisar de un anuncio no oculto"
+  },
+  "settings": {
+    "message": "Ajustes"
+  },
+  "back": {
+    "message": "Atrás"
+  },
+  "exportSettings": {
+    "message": "Exportar ajustes"
+  },
+  "importSettings": {
+    "message": "Importar ajustes"
+  },
+  "resetSettings": {
+    "message": "Restablecer ajustes"
+  },
+  "resetQuestion": {
+    "message": "¿Restablecer todos los ajustes, las palabras silenciadas y el total de elementos ocultos?"
+  },
+  "reset": {
+    "message": "Restablecer"
+  },
+  "cancel": {
+    "message": "Cancelar"
+  },
+  "exported": {
+    "message": "Ajustes exportados."
+  },
+  "exportFailed": {
+    "message": "No se pudo exportar. Inténtalo de nuevo."
+  },
+  "imported": {
+    "message": "Ajustes importados."
+  },
+  "importFailed": {
+    "message": "No se pudo importar. Elige un archivo de ajustes de Clarity."
+  },
+  "resetDone": {
+    "message": "Ajustes restablecidos."
+  },
+  "saveFailed": {
+    "message": "No se pudo guardar el cambio. Inténtalo de nuevo."
+  },
+  "syncNote": {
+    "message": "Los ajustes pueden sincronizarse con la cuenta del navegador."
+  },
+  "notAffiliated": {
+    "message": "Sin relación con Meta."
+  },
+  "version": {
+    "message": "Versión $1"
+  },
+  "sourceCode": {
+    "message": "Código fuente"
+  },
+  "groupFeed": {
+    "message": "Feed"
+  },
+  "groupGroups": {
+    "message": "Grupos"
+  },
+  "groupFriends": {
+    "message": "Amigos"
+  },
+  "groupReels": {
+    "message": "Reels"
+  },
+  "unjoinedGroups": {
+    "message": "Publicaciones de grupos en los que no estás"
+  },
+  "friendRequests": {
+    "message": "Solicitudes de amistad"
+  },
+  "blockReels": {
+    "message": "Bloquear la página de Reels"
+  },
+  "blockReelsHint": {
+    "message": "Aun así puedes elegir ver uno."
+  },
+  "reelsBlocked": {
+    "message": "Clarity ha bloqueado la página de Reels."
+  },
+  "reelsWatchOne": {
+    "message": "Ver solo este"
+  },
+  "reelsGoHome": {
+    "message": "Ir a inicio"
+  },
+  "retrying": {
+    "message": "No se pudieron leer los ajustes. Reintentando…"
+  },
+  "groupMore": {
+    "message": "Más"
+  },
+  "cleanLinks": {
+    "message": "Abrir enlaces directamente"
+  },
+  "cleanLinksHint": {
+    "message": "Sin redirección ni rastreo de Facebook, y sin su aviso de enlaces peligrosos."
+  },
+  "metaAI": {
+    "message": "Accesos directos a Meta AI"
+  },
+  "allTime": {
+    "message": "Ocultos desde el $2: $1"
+  },
+  "languageNote": {
+    "message": "Puede que no se reconozcan los anuncios en este idioma."
+  },
+  "appName": {
+    "message": "Clarity for Facebook"
+  },
+  "supportProject": {
+    "message": "Apoya el proyecto"
+  },
+  "rateClarity": {
+    "message": "Valorar Clarity"
+  },
+  "ratePrompt": {
+    "message": "Clarity ha ocultado $1 elementos por ti. ¿Quieres valorarla?"
+  },
+  "noThanks": {
+    "message": "No, gracias"
+  }
+}

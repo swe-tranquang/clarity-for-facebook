@@ -1,6 +1,6 @@
 # Privacy Policy for Clarity for Facebook
 
-**Last Updated:** December 27, 2025
+**Last Updated:** December 27, 2026
 
 ## Overview
 
@@ -8,18 +8,21 @@ Clarity for Facebook is a browser extension that helps users customize their Fac
 
 ## Data Collection
 
-**We do NOT collect, store, or transmit any personal data.**
+**We do not collect any personal data, and nothing is ever sent to us.**
 
 ## Data Storage
 
-- All user preferences and settings are stored **locally** on your device using Chrome's storage API
-- No data is sent to external servers
+- Your settings, including any muted words you add, are saved with your browser's sync storage. If browser sync is on, your browser (for example Google, Microsoft or Mozilla) copies them to your other devices through your own account
+- The extension reads Facebook pages inside your browser only to decide what to hide. It does not save or send what it reads
+- A running total of hidden items and the date counting started are kept on this device only: just that number and date, plus a few random ids that stop a count being added twice, never synced or sent
+- The rating request state is kept on this device only: how many times the popup has shown it (at most 3), or that you answered it
+- The extension has no servers and sends no data to anyone
 - No analytics or tracking tools are used
-- No user behavior is monitored or recorded
+- No browsing history or Facebook activity is recorded. Apart from your settings, the only things kept are the hidden total, its start date and the rating request state above
 
 ## Permissions Used
 
-- **Storage**: Used to save your content filtering preferences locally on your device
+- **Storage**: Used to save your settings, the hidden total and the rating request state
 - **Host Permissions (facebook.com)**: Required to modify Facebook pages according to your preferences
 
 ## Third-Party Access
@@ -28,9 +31,12 @@ Clarity for Facebook is a browser extension that helps users customize their Fac
 - We do not use any third-party analytics services
 - We do not display advertisements
 
+## Chrome Web Store User Data Policy
+
+The use of information received from Google APIs will adhere to the [Chrome Web Store User Data Policy](https://developer.chrome.com/docs/webstore/program-policies/user-data-faq), including the Limited Use requirements.
+
 ## Data Security
 
-- All data remains on your local device
 - You can clear extension data at any time by removing the extension or clearing browser data
 
 ## Changes to This Policy
@@ -42,12 +48,12 @@ We may update this privacy policy from time to time. Any changes will be posted 
 For questions or concerns about this privacy policy, please contact:
 
 - GitHub: https://github.com/swe-tranquang/clarity-for-facebook/issues
-- Email: swe-tranquang@gmail.com
+- Email: swe.tranquang@gmail.com
 
 ## Your Rights
 
 You have the right to:
 
-- View what data is stored (only local preferences)
+- View what data is stored (your settings, which you can export from the popup, and the hidden total)
 - Delete all data by uninstalling the extension
 - Request information about our data practices

@@ -1,0 +1,227 @@
+{
+  "extName": {
+    "message": "Clarity for Facebook: weniger Werbung & Reels"
+  },
+  "extDescription": {
+    "message": "Blende auf Facebook Werbung, Vorschläge, Reels und fremde Gruppen aus und sieh mehr von Freunden."
+  },
+  "langCode": {
+    "message": "de"
+  },
+  "textDirection": {
+    "message": "ltr"
+  },
+  "masterLabel": {
+    "message": "Meinen Feed aufräumen"
+  },
+  "on": {
+    "message": "An"
+  },
+  "off": {
+    "message": "Aus"
+  },
+  "hiddenOne": {
+    "message": "Element auf dieser Seite ausgeblendet"
+  },
+  "hiddenOther": {
+    "message": "Elemente auf dieser Seite ausgeblendet"
+  },
+  "offStatus": {
+    "message": "Zurzeit wird nichts ausgeblendet."
+  },
+  "nothingYet": {
+    "message": "Auf dieser Seite wurde noch nichts ausgeblendet."
+  },
+  "notFacebook": {
+    "message": "Die Anzahl erscheint in Facebook-Tabs. Schon dort? Lade die Seite neu."
+  },
+  "openFacebook": {
+    "message": "Facebook öffnen"
+  },
+  "groupAds": {
+    "message": "Werbung"
+  },
+  "sponsored": {
+    "message": "Gesponserte Beiträge"
+  },
+  "rightColumn": {
+    "message": "Werbung in der rechten Spalte"
+  },
+  "marketplace": {
+    "message": "Werbung im Marketplace"
+  },
+  "searchAds": {
+    "message": "Werbung in Suchergebnissen"
+  },
+  "suggested": {
+    "message": "Vorgeschlagene Beiträge"
+  },
+  "people": {
+    "message": "Personen, die du kennen könntest"
+  },
+  "groups": {
+    "message": "Gruppenvorschläge"
+  },
+  "stories": {
+    "message": "Stories"
+  },
+  "reels": {
+    "message": "Reels im Feed und in Menüs"
+  },
+  "beta": {
+    "message": "Beta"
+  },
+  "betaHint": {
+    "message": "Noch in Erprobung, manches kann durchrutschen."
+  },
+  "mutedTitle": {
+    "message": "Stummgeschaltete Wörter"
+  },
+  "mutedHint": {
+    "message": "Beiträge mit diesen Wörtern werden ausgeblendet."
+  },
+  "mutedPlaceholder": {
+    "message": "Wort oder Wortgruppe"
+  },
+  "add": {
+    "message": "Hinzufügen"
+  },
+  "removeWord": {
+    "message": "„$1“ entfernen"
+  },
+  "reveal": {
+    "message": "Ausgeblendetes anzeigen"
+  },
+  "revealHint": {
+    "message": "Erscheint blass und mit Rahmen."
+  },
+  "friendsFeed": {
+    "message": "Freunde-Feed"
+  },
+  "reportAd": {
+    "message": "Übersehene Werbung melden"
+  },
+  "settings": {
+    "message": "Einstellungen"
+  },
+  "back": {
+    "message": "Zurück"
+  },
+  "exportSettings": {
+    "message": "Einstellungen exportieren"
+  },
+  "importSettings": {
+    "message": "Einstellungen importieren"
+  },
+  "resetSettings": {
+    "message": "Auf Standard zurücksetzen"
+  },
+  "resetQuestion": {
+    "message": "Alle Einstellungen, stummgeschalteten Wörter und den Gesamtzähler zurücksetzen?"
+  },
+  "reset": {
+    "message": "Zurücksetzen"
+  },
+  "cancel": {
+    "message": "Abbrechen"
+  },
+  "exported": {
+    "message": "Einstellungen exportiert."
+  },
+  "exportFailed": {
+    "message": "Export fehlgeschlagen. Versuch es noch einmal."
+  },
+  "imported": {
+    "message": "Einstellungen importiert."
+  },
+  "importFailed": {
+    "message": "Import fehlgeschlagen. Wähle eine Clarity-Einstellungsdatei."
+  },
+  "resetDone": {
+    "message": "Einstellungen zurückgesetzt."
+  },
+  "saveFailed": {
+    "message": "Änderung nicht gespeichert. Versuch es noch einmal."
+  },
+  "syncNote": {
+    "message": "Einstellungen werden ggf. über dein Browserkonto synchronisiert."
+  },
+  "notAffiliated": {
+    "message": "Nicht mit Meta verbunden."
+  },
+  "version": {
+    "message": "Version $1"
+  },
+  "sourceCode": {
+    "message": "Quellcode"
+  },
+  "groupFeed": {
+    "message": "Feed"
+  },
+  "groupGroups": {
+    "message": "Gruppen"
+  },
+  "groupFriends": {
+    "message": "Freunde"
+  },
+  "groupReels": {
+    "message": "Reels"
+  },
+  "unjoinedGroups": {
+    "message": "Beiträge aus Gruppen, in denen du nicht bist"
+  },
+  "friendRequests": {
+    "message": "Freundschaftsanfragen"
+  },
+  "blockReels": {
+    "message": "Reels-Seite blockieren"
+  },
+  "blockReelsHint": {
+    "message": "Ein einzelnes kannst du trotzdem ansehen."
+  },
+  "reelsBlocked": {
+    "message": "Clarity hat die Reels-Seite blockiert."
+  },
+  "reelsWatchOne": {
+    "message": "Dieses ansehen"
+  },
+  "reelsGoHome": {
+    "message": "Zur Startseite"
+  },
+  "retrying": {
+    "message": "Einstellungen nicht lesbar. Neuer Versuch…"
+  },
+  "groupMore": {
+    "message": "Mehr"
+  },
+  "cleanLinks": {
+    "message": "Links direkt öffnen"
+  },
+  "cleanLinksHint": {
+    "message": "Ohne Facebook-Umleitung und Tracking, auch ohne Warnseite bei gefährlichen Links."
+  },
+  "metaAI": {
+    "message": "Meta-AI-Verknüpfungen"
+  },
+  "allTime": {
+    "message": "Seit $2 ausgeblendet: $1"
+  },
+  "languageNote": {
+    "message": "Werbung wird in dieser Sprache evtl. nicht erkannt."
+  },
+  "appName": {
+    "message": "Clarity for Facebook"
+  },
+  "supportProject": {
+    "message": "Projekt unterstützen"
+  },
+  "rateClarity": {
+    "message": "Clarity bewerten"
+  },
+  "ratePrompt": {
+    "message": "Clarity hat $1 Elemente für dich ausgeblendet. Magst du die Erweiterung bewerten?"
+  },
+  "noThanks": {
+    "message": "Nein, danke"
+  }
+}
