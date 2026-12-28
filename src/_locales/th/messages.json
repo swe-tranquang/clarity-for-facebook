@@ -1,0 +1,227 @@
+{
+  "extName": {
+    "message": "Clarity for Facebook: ซ่อนโฆษณาและ Reels"
+  },
+  "extDescription": {
+    "message": "ซ่อนโฆษณา โพสต์แนะนำ Reels และโพสต์จากกลุ่มที่ไม่ได้เข้าร่วมบน Facebook เพื่อเห็นเพื่อนมากขึ้น"
+  },
+  "langCode": {
+    "message": "th"
+  },
+  "textDirection": {
+    "message": "ltr"
+  },
+  "masterLabel": {
+    "message": "จัดระเบียบฟีด"
+  },
+  "on": {
+    "message": "เปิด"
+  },
+  "off": {
+    "message": "ปิด"
+  },
+  "hiddenOne": {
+    "message": "รายการถูกซ่อนในหน้านี้"
+  },
+  "hiddenOther": {
+    "message": "รายการถูกซ่อนในหน้านี้"
+  },
+  "offStatus": {
+    "message": "ขณะนี้ไม่มีการซ่อนอะไร"
+  },
+  "nothingYet": {
+    "message": "ยังไม่มีอะไรถูกซ่อนในหน้านี้"
+  },
+  "notFacebook": {
+    "message": "จำนวนจะแสดงในแท็บ Facebook หากเปิดอยู่แล้ว ให้โหลดหน้าใหม่"
+  },
+  "openFacebook": {
+    "message": "เปิด Facebook"
+  },
+  "groupAds": {
+    "message": "โฆษณา"
+  },
+  "sponsored": {
+    "message": "โพสต์ที่ได้รับการสนับสนุน"
+  },
+  "rightColumn": {
+    "message": "โฆษณาในคอลัมน์ด้านขวา"
+  },
+  "marketplace": {
+    "message": "โฆษณาใน Marketplace"
+  },
+  "searchAds": {
+    "message": "โฆษณาในผลการค้นหา"
+  },
+  "suggested": {
+    "message": "โพสต์ที่แนะนำ"
+  },
+  "people": {
+    "message": "คนที่คุณอาจรู้จัก"
+  },
+  "groups": {
+    "message": "กลุ่มที่แนะนำ"
+  },
+  "stories": {
+    "message": "สตอรี่"
+  },
+  "reels": {
+    "message": "Reels ในฟีดและเมนู"
+  },
+  "beta": {
+    "message": "เบต้า"
+  },
+  "betaHint": {
+    "message": "อยู่ระหว่างทดสอบ อาจซ่อนไม่ครบ"
+  },
+  "mutedTitle": {
+    "message": "คำที่ปิดเสียง"
+  },
+  "mutedHint": {
+    "message": "โพสต์ที่มีคำเหล่านี้จะถูกซ่อน"
+  },
+  "mutedPlaceholder": {
+    "message": "คำหรือวลี"
+  },
+  "add": {
+    "message": "เพิ่ม"
+  },
+  "removeWord": {
+    "message": "ลบ “$1”"
+  },
+  "reveal": {
+    "message": "แสดงสิ่งที่ซ่อนไว้"
+  },
+  "revealHint": {
+    "message": "จะแสดงแบบจางพร้อมกรอบ"
+  },
+  "friendsFeed": {
+    "message": "ฟีดเพื่อน"
+  },
+  "reportAd": {
+    "message": "แจ้งโฆษณาที่หลุดมา"
+  },
+  "settings": {
+    "message": "การตั้งค่า"
+  },
+  "back": {
+    "message": "กลับ"
+  },
+  "exportSettings": {
+    "message": "ส่งออกการตั้งค่า"
+  },
+  "importSettings": {
+    "message": "นำเข้าการตั้งค่า"
+  },
+  "resetSettings": {
+    "message": "คืนค่าเริ่มต้น"
+  },
+  "resetQuestion": {
+    "message": "รีเซ็ตการตั้งค่าทั้งหมด คำที่ปิดเสียง และยอดรวมที่ซ่อนไว้หรือไม่"
+  },
+  "reset": {
+    "message": "รีเซ็ต"
+  },
+  "cancel": {
+    "message": "ยกเลิก"
+  },
+  "exported": {
+    "message": "ส่งออกการตั้งค่าแล้ว"
+  },
+  "exportFailed": {
+    "message": "ส่งออกไม่ได้ ลองอีกครั้ง"
+  },
+  "imported": {
+    "message": "นำเข้าการตั้งค่าแล้ว"
+  },
+  "importFailed": {
+    "message": "นำเข้าไม่ได้ โปรดเลือกไฟล์การตั้งค่าของ Clarity"
+  },
+  "resetDone": {
+    "message": "คืนค่าเริ่มต้นแล้ว"
+  },
+  "saveFailed": {
+    "message": "บันทึกการเปลี่ยนแปลงไม่ได้ ลองอีกครั้ง"
+  },
+  "syncNote": {
+    "message": "การตั้งค่าอาจซิงค์ผ่านบัญชีเบราว์เซอร์ของคุณ"
+  },
+  "notAffiliated": {
+    "message": "ไม่มีส่วนเกี่ยวข้องกับ Meta"
+  },
+  "version": {
+    "message": "เวอร์ชัน $1"
+  },
+  "sourceCode": {
+    "message": "ซอร์สโค้ด"
+  },
+  "groupFeed": {
+    "message": "ฟีด"
+  },
+  "groupGroups": {
+    "message": "กลุ่ม"
+  },
+  "groupFriends": {
+    "message": "เพื่อน"
+  },
+  "groupReels": {
+    "message": "Reels"
+  },
+  "unjoinedGroups": {
+    "message": "โพสต์จากกลุ่มที่คุณไม่ได้เข้าร่วม"
+  },
+  "friendRequests": {
+    "message": "คำขอเป็นเพื่อน"
+  },
+  "blockReels": {
+    "message": "บล็อกหน้า Reels"
+  },
+  "blockReelsHint": {
+    "message": "ยังเลือกดูทีละคลิปได้"
+  },
+  "reelsBlocked": {
+    "message": "Clarity บล็อกหน้า Reels ไว้"
+  },
+  "reelsWatchOne": {
+    "message": "ดูคลิปนี้"
+  },
+  "reelsGoHome": {
+    "message": "ไปหน้าหลัก"
+  },
+  "retrying": {
+    "message": "อ่านการตั้งค่าไม่ได้ กำลังลองใหม่…"
+  },
+  "groupMore": {
+    "message": "เพิ่มเติม"
+  },
+  "cleanLinks": {
+    "message": "เปิดลิงก์โดยตรง"
+  },
+  "cleanLinksHint": {
+    "message": "ข้ามการเปลี่ยนเส้นทางและการติดตามของ Facebook รวมถึงหน้าเตือนลิงก์อันตราย"
+  },
+  "metaAI": {
+    "message": "ทางลัด Meta AI"
+  },
+  "allTime": {
+    "message": "ซ่อนแล้ว $1 รายการตั้งแต่ $2"
+  },
+  "languageNote": {
+    "message": "อาจตรวจไม่พบโฆษณาในภาษาของหน้านี้"
+  },
+  "appName": {
+    "message": "Clarity for Facebook"
+  },
+  "supportProject": {
+    "message": "สนับสนุนโปรเจกต์นี้"
+  },
+  "rateClarity": {
+    "message": "ให้คะแนน Clarity"
+  },
+  "ratePrompt": {
+    "message": "Clarity ซ่อนให้คุณไปแล้ว $1 รายการ ช่วยให้คะแนนได้ไหม"
+  },
+  "noThanks": {
+    "message": "ไม่ล่ะ ขอบคุณ"
+  }
+}

@@ -1,0 +1,227 @@
+{
+  "extName": {
+    "message": "Clarity for Facebook：広告とリールを非表示"
+  },
+  "extDescription": {
+    "message": "Facebookの広告、おすすめ投稿、リール、未参加グループの投稿を非表示にして、友達の投稿を見やすく。"
+  },
+  "langCode": {
+    "message": "ja"
+  },
+  "textDirection": {
+    "message": "ltr"
+  },
+  "masterLabel": {
+    "message": "フィードを整理する"
+  },
+  "on": {
+    "message": "オン"
+  },
+  "off": {
+    "message": "オフ"
+  },
+  "hiddenOne": {
+    "message": "件をこのページで非表示"
+  },
+  "hiddenOther": {
+    "message": "件をこのページで非表示"
+  },
+  "offStatus": {
+    "message": "何も非表示にしていません。"
+  },
+  "nothingYet": {
+    "message": "このページではまだ何も非表示にしていません。"
+  },
+  "notFacebook": {
+    "message": "件数はFacebookのタブで表示されます。表示中なら再読み込みしてください。"
+  },
+  "openFacebook": {
+    "message": "Facebookを開く"
+  },
+  "groupAds": {
+    "message": "広告"
+  },
+  "sponsored": {
+    "message": "広告の投稿"
+  },
+  "rightColumn": {
+    "message": "右側の広告"
+  },
+  "marketplace": {
+    "message": "Marketplaceの広告"
+  },
+  "searchAds": {
+    "message": "検索結果の広告"
+  },
+  "suggested": {
+    "message": "おすすめの投稿"
+  },
+  "people": {
+    "message": "知り合いかも"
+  },
+  "groups": {
+    "message": "おすすめのグループ"
+  },
+  "stories": {
+    "message": "ストーリーズ"
+  },
+  "reels": {
+    "message": "フィードとメニューのリール"
+  },
+  "beta": {
+    "message": "ベータ版"
+  },
+  "betaHint": {
+    "message": "テスト中のため、見逃すことがあります。"
+  },
+  "mutedTitle": {
+    "message": "ミュートする語句"
+  },
+  "mutedHint": {
+    "message": "これらの語句を含む投稿は非表示になります。"
+  },
+  "mutedPlaceholder": {
+    "message": "単語やフレーズ"
+  },
+  "add": {
+    "message": "追加"
+  },
+  "removeWord": {
+    "message": "「$1」を削除"
+  },
+  "reveal": {
+    "message": "非表示にした内容を表示"
+  },
+  "revealHint": {
+    "message": "薄く枠線付きで表示します。"
+  },
+  "friendsFeed": {
+    "message": "友達のフィード"
+  },
+  "reportAd": {
+    "message": "見逃した広告を報告"
+  },
+  "settings": {
+    "message": "設定"
+  },
+  "back": {
+    "message": "戻る"
+  },
+  "exportSettings": {
+    "message": "設定をエクスポート"
+  },
+  "importSettings": {
+    "message": "設定をインポート"
+  },
+  "resetSettings": {
+    "message": "初期設定に戻す"
+  },
+  "resetQuestion": {
+    "message": "すべての設定、ミュートする語句、非表示の累計件数をリセットしますか？"
+  },
+  "reset": {
+    "message": "戻す"
+  },
+  "cancel": {
+    "message": "キャンセル"
+  },
+  "exported": {
+    "message": "設定をエクスポートしました。"
+  },
+  "exportFailed": {
+    "message": "エクスポートできませんでした。もう一度お試しください。"
+  },
+  "imported": {
+    "message": "設定をインポートしました。"
+  },
+  "importFailed": {
+    "message": "インポートできません。Clarityの設定ファイルを選んでください。"
+  },
+  "resetDone": {
+    "message": "初期設定に戻しました。"
+  },
+  "saveFailed": {
+    "message": "変更を保存できませんでした。もう一度お試しください。"
+  },
+  "syncNote": {
+    "message": "設定はブラウザのアカウントで同期されることがあります。"
+  },
+  "notAffiliated": {
+    "message": "Meta社とは関係ありません。"
+  },
+  "version": {
+    "message": "バージョン $1"
+  },
+  "sourceCode": {
+    "message": "ソースコード"
+  },
+  "groupFeed": {
+    "message": "フィード"
+  },
+  "groupGroups": {
+    "message": "グループ"
+  },
+  "groupFriends": {
+    "message": "友達"
+  },
+  "groupReels": {
+    "message": "リール"
+  },
+  "unjoinedGroups": {
+    "message": "参加していないグループの投稿"
+  },
+  "friendRequests": {
+    "message": "友達リクエスト"
+  },
+  "blockReels": {
+    "message": "リールのページをブロック"
+  },
+  "blockReelsHint": {
+    "message": "1本だけ見ることもできます。"
+  },
+  "reelsBlocked": {
+    "message": "Clarityがリールのページをブロックしました。"
+  },
+  "reelsWatchOne": {
+    "message": "この1本を見る"
+  },
+  "reelsGoHome": {
+    "message": "ホームに戻る"
+  },
+  "retrying": {
+    "message": "設定を読み込めません。再試行しています…"
+  },
+  "groupMore": {
+    "message": "その他"
+  },
+  "cleanLinks": {
+    "message": "リンクを直接開く"
+  },
+  "cleanLinksHint": {
+    "message": "Facebookの経由ページと追跡を省きます。危険なリンクの警告も出ません。"
+  },
+  "metaAI": {
+    "message": "Meta AIのショートカット"
+  },
+  "allTime": {
+    "message": "$2以降に$1件を非表示"
+  },
+  "languageNote": {
+    "message": "このページの言語では広告を見分けられないことがあります。"
+  },
+  "appName": {
+    "message": "Clarity for Facebook"
+  },
+  "supportProject": {
+    "message": "このプロジェクトを支援"
+  },
+  "rateClarity": {
+    "message": "Clarityを評価"
+  },
+  "ratePrompt": {
+    "message": "Clarityが$1件を非表示にしました。評価していただけますか？"
+  },
+  "noThanks": {
+    "message": "いいえ、結構です"
+  }
+}
