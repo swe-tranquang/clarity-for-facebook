@@ -1,7 +1,10 @@
 const path = require('path');
 const CopyWebpackPlugin = require('copy-webpack-plugin');
+const { DefinePlugin } = require('webpack');
 const HtmlWebpackPlugin = require('html-webpack-plugin');
 const MiniCssExtractPlugin = require('mini-css-extract-plugin');
+
+const { version } = require('./package.json');
 
 const targetBrowser = process.env.TARGET_BROWSER || 'chrome';
 
@@ -56,10 +59,15 @@ module.exports = (env, argv) => {
       extensions: ['.tsx', '.ts', '.js', '.jsx'],
       alias: {
         '@': path.resolve(__dirname, 'src'),
+        'react/jsx-runtime': 'preact/jsx-runtime',
+        react: 'preact/compat',
+        'react-dom': 'preact/compat',
       },
     },
 
     plugins: [
+      new DefinePlugin({ __VERSION__: JSON.stringify(version) }),
+
       new MiniCssExtractPlugin({
         filename: '[name].css',
       }),
@@ -78,6 +86,10 @@ module.exports = (env, argv) => {
             noErrorOnMissing: true,
           },
           {
+            from: 'src/_locales',
+            to: '_locales',
+          },
+          {
             from: 'src/content/content.css',
             to: 'content.css',
             noErrorOnMissing: false,
@@ -86,6 +98,7 @@ module.exports = (env, argv) => {
             from: `manifests/manifest.${targetBrowser}.json`,
             to: 'manifest.json',
             noErrorOnMissing: false,
+            transform: (content) => JSON.stringify({ version, ...JSON.parse(content) }, null, 2),
           },
         ],
       }),

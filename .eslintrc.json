@@ -2,7 +2,8 @@
   "env": {
     "browser": true,
     "es2021": true,
-    "webextensions": true
+    "webextensions": true,
+    "node": true
   },
   "extends": [
     "eslint:recommended",
@@ -27,12 +28,19 @@
     "react/react-in-jsx-scope": "off",
     "@typescript-eslint/no-explicit-any": "warn",
     "@typescript-eslint/explicit-module-boundary-types": "off",
-    "no-console": ["warn", { "allow": ["warn", "error"] }]
+    "no-console": [
+      "warn",
+      {
+        "allow": [
+          "warn",
+          "error"
+        ]
+      }
+    ]
   },
   "settings": {
     "react": {
-      "version": "detect"
+      "version": "18.2"
     }
   }
 }
-

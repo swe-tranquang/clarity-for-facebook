@@ -1,0 +1,227 @@
+{
+  "extName": {
+    "message": "Clarity for Facebook：屏蔽广告和 Reels"
+  },
+  "extDescription": {
+    "message": "隐藏 Facebook 上的广告、推荐帖子、Reels 和未加入小组的内容，多看看好友的动态。"
+  },
+  "langCode": {
+    "message": "zh-CN"
+  },
+  "textDirection": {
+    "message": "ltr"
+  },
+  "masterLabel": {
+    "message": "清理动态消息"
+  },
+  "on": {
+    "message": "已开启"
+  },
+  "off": {
+    "message": "已关闭"
+  },
+  "hiddenOne": {
+    "message": "条内容已在本页隐藏"
+  },
+  "hiddenOther": {
+    "message": "条内容已在本页隐藏"
+  },
+  "offStatus": {
+    "message": "目前不会隐藏任何内容。"
+  },
+  "nothingYet": {
+    "message": "本页还没有隐藏任何内容。"
+  },
+  "notFacebook": {
+    "message": "在 Facebook 页面上才会显示数量。已经在了？请刷新页面。"
+  },
+  "openFacebook": {
+    "message": "打开 Facebook"
+  },
+  "groupAds": {
+    "message": "广告"
+  },
+  "sponsored": {
+    "message": "赞助帖子"
+  },
+  "rightColumn": {
+    "message": "右侧栏广告"
+  },
+  "marketplace": {
+    "message": "Marketplace 广告"
+  },
+  "searchAds": {
+    "message": "搜索结果中的广告"
+  },
+  "suggested": {
+    "message": "为你推荐的帖子"
+  },
+  "people": {
+    "message": "你可能认识的人"
+  },
+  "groups": {
+    "message": "推荐小组"
+  },
+  "stories": {
+    "message": "快拍"
+  },
+  "reels": {
+    "message": "动态和菜单中的 Reels"
+  },
+  "beta": {
+    "message": "测试版"
+  },
+  "betaHint": {
+    "message": "仍在测试，可能会有遗漏。"
+  },
+  "mutedTitle": {
+    "message": "屏蔽词"
+  },
+  "mutedHint": {
+    "message": "含有这些词的帖子会被隐藏。"
+  },
+  "mutedPlaceholder": {
+    "message": "词语或短语"
+  },
+  "add": {
+    "message": "添加"
+  },
+  "removeWord": {
+    "message": "移除“$1”"
+  },
+  "reveal": {
+    "message": "显示已隐藏的内容"
+  },
+  "revealHint": {
+    "message": "以淡化并带边框的样式显示。"
+  },
+  "friendsFeed": {
+    "message": "好友动态"
+  },
+  "reportAd": {
+    "message": "反馈漏掉的广告"
+  },
+  "settings": {
+    "message": "设置"
+  },
+  "back": {
+    "message": "返回"
+  },
+  "exportSettings": {
+    "message": "导出设置"
+  },
+  "importSettings": {
+    "message": "导入设置"
+  },
+  "resetSettings": {
+    "message": "恢复默认设置"
+  },
+  "resetQuestion": {
+    "message": "要重置所有设置、屏蔽词和累计隐藏数量吗？"
+  },
+  "reset": {
+    "message": "重置"
+  },
+  "cancel": {
+    "message": "取消"
+  },
+  "exported": {
+    "message": "设置已导出。"
+  },
+  "exportFailed": {
+    "message": "导出失败，请重试。"
+  },
+  "imported": {
+    "message": "设置已导入。"
+  },
+  "importFailed": {
+    "message": "导入失败，请选择 Clarity 的设置文件。"
+  },
+  "resetDone": {
+    "message": "已恢复默认设置。"
+  },
+  "saveFailed": {
+    "message": "更改未能保存，请重试。"
+  },
+  "syncNote": {
+    "message": "设置可能会通过浏览器账号同步。"
+  },
+  "notAffiliated": {
+    "message": "与 Meta 无关联。"
+  },
+  "version": {
+    "message": "版本 $1"
+  },
+  "sourceCode": {
+    "message": "源代码"
+  },
+  "groupFeed": {
+    "message": "动态消息"
+  },
+  "groupGroups": {
+    "message": "小组"
+  },
+  "groupFriends": {
+    "message": "好友"
+  },
+  "groupReels": {
+    "message": "Reels"
+  },
+  "unjoinedGroups": {
+    "message": "未加入小组的帖子"
+  },
+  "friendRequests": {
+    "message": "好友请求"
+  },
+  "blockReels": {
+    "message": "屏蔽 Reels 页面"
+  },
+  "blockReelsHint": {
+    "message": "仍可选择观看单个视频。"
+  },
+  "reelsBlocked": {
+    "message": "Clarity 已屏蔽 Reels 页面。"
+  },
+  "reelsWatchOne": {
+    "message": "观看这一个"
+  },
+  "reelsGoHome": {
+    "message": "返回首页"
+  },
+  "retrying": {
+    "message": "无法读取设置，正在重试…"
+  },
+  "groupMore": {
+    "message": "更多"
+  },
+  "cleanLinks": {
+    "message": "直接打开链接"
+  },
+  "cleanLinksHint": {
+    "message": "跳过 Facebook 的中转和跟踪，也不再显示危险链接警告页。"
+  },
+  "metaAI": {
+    "message": "Meta AI 快捷入口"
+  },
+  "allTime": {
+    "message": "自 $2 起已隐藏 $1 条"
+  },
+  "languageNote": {
+    "message": "本页语言下可能无法识别广告。"
+  },
+  "appName": {
+    "message": "Clarity for Facebook"
+  },
+  "supportProject": {
+    "message": "支持本项目"
+  },
+  "rateClarity": {
+    "message": "给 Clarity 评分"
+  },
+  "ratePrompt": {
+    "message": "Clarity 已为你隐藏 $1 条内容。愿意给它评个分吗？"
+  },
+  "noThanks": {
+    "message": "不了，谢谢"
+  }
+}

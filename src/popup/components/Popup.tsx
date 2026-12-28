@@ -1,264 +1,252 @@
-import React, { useEffect, useState } from 'react';
-import type { ExtensionSettings, FeatureKey } from '@/types';
+import { useEffect, useRef, useState, type ReactNode } from 'react';
 import { StorageService } from '@/utils/storage';
-import { FEATURES } from '@/constants';
-import { downloadJSON } from '@/utils/helpers';
-import { Header } from './Header';
-import { FeatureToggle } from './FeatureToggle';
-import { Footer } from './Footer';
+import type { ExtensionSettings } from '@/types/settings.types';
+import { GROUPS, MORE, type Filter } from '../filters';
+import { t } from '../i18n';
+import { SPONSOR_URL } from '../links';
+import { useRating } from '../useRating';
+import { useTabStats } from '../useTabStats';
+import { MasterSwitch } from './MasterSwitch';
+import { MutedWords } from './MutedWords';
+import { RatingCard } from './RatingCard';
+import { SettingsView } from './SettingsView';
+import { SwitchRow } from './Switch';
 
-/**
- * Main popup component
- */
-export const Popup: React.FC = () => {
-  const [settings, setSettings] = useState<ExtensionSettings | null>(null);
-  const [loading, setLoading] = useState(true);
-  const [message, setMessage] = useState<{
-    type: 'success' | 'error';
-    text: string;
-  } | null>(null);
+const REPORT_URL = 'https://github.com/swe-tranquang/clarity-for-facebook/issues/new?title=Missed%20ad';
+const FRIENDS_URL = 'https://www.facebook.com/?filter=friends&sk=h_chr';
 
-  // Load settings on mount
-  useEffect(() => {
-    loadSettings();
-  }, []);
+type Change = (settings: ExtensionSettings) => ExtensionSettings;
 
-  /**
-   * Load settings from storage
-   */
-  const loadSettings = async () => {
-    try {
-      const loadedSettings = await StorageService.getSettings();
-      setSettings(loadedSettings);
-    } catch (error) {
-      console.error('[Popup] Failed to load settings:', error);
-      showMessage('error', 'Failed to load settings');
-    } finally {
-      setLoading(false);
-    }
-  };
+// Classic scrollbars take width from the list; the stylesheet takes it back out of the right margin.
+function fitScrollbar(list: HTMLElement | null) {
+  if (!list) return;
+  new ResizeObserver(() => document.documentElement.style.setProperty('--scrollbar', `${list.offsetWidth - list.clientWidth}px`)).observe(list);
+}
 
-  /**
-   * Handle feature toggle
-   */
-  const handleToggle = async (key: string, value: boolean) => {
-    if (!settings) return;
-
-    try {
-      const newSettings = { ...settings };
-
-      // If toggling clean mode, update all other features
-      if (key === 'cleanMode') {
-        newSettings.cleanMode = value;
-      } else {
-        // Update individual feature
-        newSettings[key as FeatureKey] = value;
-      }
-
-      await StorageService.saveSettings(newSettings);
-      setSettings(newSettings);
-    } catch (error) {
-      console.error('[Popup] Failed to save settings:', error);
-      showMessage('error', 'Failed to save settings');
-    }
-  };
-
-  /**
-   * Export settings to JSON file
-   */
-  const handleExport = async () => {
-    try {
-      const exportData = await StorageService.exportSettings();
-      const filename = `clarity-settings-${new Date().getTime()}.json`;
-      downloadJSON(exportData, filename);
-      showMessage('success', 'Settings exported successfully!');
-    } catch (error) {
-      showMessage('error', 'Failed to export settings');
-      console.error('Failed to export settings:', error);
-    }
-  };
-
-  /**
-   * Import settings from JSON file
-   */
-  const handleImport = () => {
-    const input = document.createElement('input');
-    input.type = 'file';
-    input.accept = '.json';
-
-    input.onchange = async (e) => {
-      const file = (e.target as HTMLInputElement).files?.[0];
-      if (!file) return;
-
-      try {
-        const text = await file.text();
-        const data = JSON.parse(text);
-        await StorageService.importSettings(data);
-        await loadSettings();
-        showMessage('success', 'Settings imported successfully!');
-      } catch (error) {
-        showMessage('error', 'Failed to import settings. Invalid file format.');
-        console.error('Failed to import settings:', error);
-      }
-    };
-
-    input.click();
-  };
-
-  /**
-   * Reset settings to default
-   */
-  const handleReset = async () => {
-    if (!confirm('Are you sure you want to reset all settings to default?')) {
-      return;
-    }
-
-    try {
-      await StorageService.resetSettings();
-      await loadSettings();
-      showMessage('success', 'Settings reset to default!');
-    } catch (error) {
-      showMessage('error', 'Failed to reset settings');
-      console.error('Failed to reset settings:', error);
-    }
-  };
-
-  /**
-   * Show temporary message
-   */
-  const showMessage = (type: 'success' | 'error', text: string) => {
-    setMessage({ type, text });
-    setTimeout(() => setMessage(null), 3000);
-  };
-
-  if (loading) {
-    return (
-      <div className="popup-container flex items-center justify-center bg-gradient-to-br from-gray-50 to-gray-100">
-        <div className="text-center">
-          <div className="relative w-16 h-16 mx-auto mb-4">
-            <div className="absolute inset-0 border-4 border-blue-200 rounded-full"></div>
-            <div className="absolute inset-0 border-4 border-blue-600 rounded-full border-t-transparent animate-spin"></div>
-          </div>
-          <p className="text-gray-600 font-medium">Loading settings...</p>
-        </div>
-      </div>
-    );
-  }
-
-  if (!settings) {
-    return (
-      <div className="popup-container flex items-center justify-center bg-gradient-to-br from-gray-50 to-gray-100">
-        <div className="text-center bg-white rounded-xl shadow-lg p-8">
-          <div className="w-16 h-16 bg-red-100 rounded-full flex items-center justify-center mx-auto mb-4">
-            <svg className="w-8 h-8 text-red-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 8v4m0 4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
-            </svg>
-          </div>
-          <p className="text-red-600 font-semibold mb-4">Failed to load settings</p>
-          <button
-            onClick={loadSettings}
-            className="px-6 py-2.5 bg-gradient-to-r from-blue-600 to-indigo-600 text-white font-medium rounded-lg hover:from-blue-700 hover:to-indigo-700 transition-all duration-200 shadow-md hover:shadow-lg"
-          >
-            Retry
-          </button>
-        </div>
-      </div>
-    );
-  }
-
-  const cleanModeFeature = FEATURES.find((f) => f.key === 'cleanMode')!;
-  const otherFeatures = FEATURES.filter((f) => f.key !== 'cleanMode');
-
+function Brand({ children }: { children?: ReactNode }) {
   return (
-    <div className="popup-container bg-gradient-to-br from-gray-50 to-gray-100 flex flex-col">
-      <Header onExport={handleExport} onImport={handleImport} onReset={handleReset} />
-
-      {/* Message notification */}
-      {message && (
-        <div className="mx-6 mt-4 animate-slide-down">
-          <div
-            className={`p-4 rounded-xl text-sm font-medium shadow-lg backdrop-blur-sm ${message.type === 'success'
-              ? 'bg-gradient-to-r from-green-50 to-emerald-50 text-green-800 border-2 border-green-200'
-              : 'bg-gradient-to-r from-red-50 to-rose-50 text-red-800 border-2 border-red-200'
-              }`}
-          >
-            <div className="flex items-center space-x-3">
-              {message.type === 'success' ? (
-                <svg className="w-5 h-5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
-                </svg>
-              ) : (
-                <svg className="w-5 h-5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 8v4m0 4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
-                </svg>
-              )}
-              <span>{message.text}</span>
-            </div>
-          </div>
-        </div>
-      )}
-
-      {/* Features list */}
-      <div className="flex-1 overflow-y-auto p-4">
-        {/* Clean Mode toggle */}
-        <FeatureToggle
-          feature={cleanModeFeature}
-          isEnabled={settings.cleanMode}
-          onChange={handleToggle}
-        />
-
-        {/* Info message when clean mode is off */}
-        {!settings.cleanMode && (
-          <div className="bg-gradient-to-r from-amber-50 to-yellow-50 border-2 border-amber-200 rounded-xl p-4 mb-4 shadow-sm">
-            <div className="flex items-start space-x-3">
-              <div className="flex-shrink-0 w-8 h-8 bg-amber-100 rounded-lg flex items-center justify-center">
-                <svg className="w-5 h-5 text-amber-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z" />
-                </svg>
-              </div>
-              <div className="flex-1">
-                <p className="font-semibold text-amber-900 mb-1">Clean Mode is disabled</p>
-                <p className="text-sm text-amber-800">
-                  Enable Clean Mode to start filtering your Facebook feed.
-                </p>
-              </div>
-            </div>
-          </div>
-        )}
-
-        {/* Other features */}
-        <div className="space-y-3">
-          {otherFeatures.map((feature) => (
-            <FeatureToggle
-              key={feature.key}
-              feature={feature}
-              isEnabled={settings[feature.key]}
-              isDisabled={!settings.cleanMode}
-              onChange={handleToggle}
-            />
-          ))}
-        </div>
-
-        {/* Helper text */}
-        <div className="mt-6 bg-gradient-to-r from-blue-50 to-indigo-50 border-2 border-blue-200 rounded-xl p-4 shadow-sm">
-          <div className="flex items-start space-x-3">
-            <div className="flex-shrink-0 w-8 h-8 bg-blue-100 rounded-lg flex items-center justify-center">
-              <svg className="w-5 h-5 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
-              </svg>
-            </div>
-            <div className="flex-1">
-              <p className="font-semibold text-blue-900 mb-1">Pro Tip</p>
-              <p className="text-sm text-blue-800">
-                Your settings are automatically synced across all your devices where you're
-                signed in to your browser.
-              </p>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <Footer />
+    <div className="brand">
+      <img src="icons/icon.svg" alt="" width="22" height="22" />
+      <h1 dir="ltr">{t('appName')}</h1>
+      {children}
     </div>
   );
-};
+}
+
+function Total({ count, since }: { count?: number; since?: number }) {
+  if (!count || !since) return null;
+  const locale = t('langCode');
+  const date = new Intl.DateTimeFormat(locale, { dateStyle: 'medium' }).format(since);
+  return <p className="total">{t('allTime', new Intl.NumberFormat(locale).format(count), date)}</p>;
+}
+
+export function Popup() {
+  const [settings, setSettings] = useState<ExtensionSettings | null>(null);
+  const [view, setView] = useState<'main' | 'settings'>(location.search.includes('settings') ? 'settings' : 'main');
+  const [failed, setFailed] = useState(false);
+  const [unreadable, setUnreadable] = useState(false);
+  const confirmed = useRef<ExtensionSettings | null>(null);
+  const latest = useRef<ExtensionSettings | null>(null);
+  const pending = useRef<Change[]>([]);
+  const gear = useRef<HTMLButtonElement>(null);
+  const returning = useRef(false);
+  const stats = useTabStats();
+  const [more, setMore] = useState<boolean | null>(null);
+  const rating = useRating(settings, stats);
+
+  // Unsaved changes stay on top of the last state storage confirmed, and drop off if the save fails.
+  const show = (stored = confirmed.current!) => {
+    confirmed.current = stored;
+    latest.current = pending.current.reduce((settings, change) => change(settings), stored);
+    setSettings(latest.current);
+  };
+
+  const load = async () => show(await StorageService.getSettings());
+
+  useEffect(() => {
+    let alive = true;
+    let timer: number;
+    const unsubscribe = StorageService.addChangeListener(show);
+    // Until a read succeeds nothing is rendered, so nothing can be saved over unread settings.
+    const read = async (delay: number) => {
+      try {
+        const stored = await StorageService.getSettings();
+        if (alive) show(stored);
+      } catch {
+        if (!alive) return;
+        setUnreadable(true);
+        timer = window.setTimeout(() => read(Math.min(delay * 2, 4000)), delay);
+      }
+    };
+    read(250);
+    return () => {
+      alive = false;
+      window.clearTimeout(timer);
+      unsubscribe();
+    };
+  }, []);
+
+  useEffect(() => {
+    if (view === 'settings') returning.current = true;
+    else if (returning.current) gear.current?.focus();
+  }, [view]);
+
+  if (!settings || !rating.ready) {
+    return (
+      <div className="app">
+        <header className="hero">
+          <Brand />
+          <div className="master-space" />
+        </header>
+        <main>
+          {unreadable && (
+            <p role="status" className="notice error">
+              {t('retrying')}
+            </p>
+          )}
+        </main>
+      </div>
+    );
+  }
+
+  const save = async (change: Change, write: () => Promise<ExtensionSettings>) => {
+    pending.current.push(change);
+    show();
+    setFailed(false);
+    try {
+      const saved = await write();
+      pending.current.splice(pending.current.indexOf(change), 1);
+      show(saved);
+    } catch {
+      pending.current.splice(pending.current.indexOf(change), 1);
+      show();
+      setFailed(true);
+    }
+  };
+
+  const update = (patch: Partial<ExtensionSettings>) =>
+    save(
+      (current) => ({ ...current, ...patch }),
+      () => StorageService.updateSettings(patch)
+    );
+
+  const addWord = (word: string) =>
+    save(
+      (current) => ({ ...current, mutedWords: [...current.mutedWords.filter((w) => w !== word), word] }),
+      () => StorageService.addMutedWord(word)
+    );
+
+  const removeWord = (word: string) =>
+    save(
+      (current) => ({ ...current, mutedWords: current.mutedWords.filter((w) => w !== word) }),
+      () => StorageService.removeMutedWord(word)
+    );
+
+  if (view === 'settings') {
+    return (
+      <div className="app">
+        <SettingsView onReload={load} onBack={() => setView('main')} />
+      </div>
+    );
+  }
+
+  const answerRating = (rate: boolean) => {
+    document.querySelector<HTMLElement>('.master')?.focus();
+    rating.answer(rate);
+  };
+
+  const on = settings.cleanMode;
+  const counts = on ? stats?.counts : undefined;
+  const value = (filter: Filter) => !!settings[filter.key];
+  // Decided once, so the group never folds itself while being used.
+  if (more === null) setMore(MORE.some(value));
+
+  const row = (filter: Filter) => (
+    <SwitchRow
+      key={filter.key}
+      id={filter.key}
+      label={t(filter.label)}
+      beta={filter.beta}
+      hint={filter.hint && t(filter.hint)}
+      count={counts?.[filter.key]}
+      checked={value(filter)}
+      onChange={(checked) => update({ [filter.key]: checked })}
+    />
+  );
+
+  return (
+    <div className={on ? 'app' : 'app paused'}>
+      <header className="hero">
+        <Brand>
+          <a className="icon-button heart" href={SPONSOR_URL} target="_blank" rel="noreferrer" aria-label={t('supportProject')} title={t('supportProject')}>
+            <svg viewBox="0 0 20 20" aria-hidden="true">
+              <path d="M10 16.5C5.5 13.5 2.75 10.8 2.75 7.75a3.6 3.6 0 0 1 7.25-1.4 3.6 3.6 0 0 1 7.25 1.4c0 3.05-2.75 5.75-7.25 8.75Z" />
+            </svg>
+          </a>
+          <button ref={gear} type="button" className="icon-button" aria-label={t('settings')} title={t('settings')} onClick={() => setView('settings')}>
+            <svg viewBox="0 0 20 20" aria-hidden="true">
+              <path d="M3 6h8m4 0h2M3 14h2m4 0h8" />
+              <circle cx="13" cy="6" r="2" />
+              <circle cx="7" cy="14" r="2" />
+            </svg>
+          </button>
+        </Brand>
+        <MasterSwitch on={on} stats={stats} ads={settings.removeSponsored} onChange={(cleanMode) => update({ cleanMode })} />
+      </header>
+
+      <main ref={fitScrollbar}>
+        {rating.count !== null && <RatingCard count={rating.count} onAnswer={answerRating} />}
+
+        {GROUPS.map((group) => (
+          <section key={group.title} aria-labelledby={group.title}>
+            <h2 id={group.title}>{t(group.title)}</h2>
+            <div className="card">{group.filters.map(row)}</div>
+          </section>
+        ))}
+
+        <section>
+          <h2>
+            <button type="button" className="more" aria-expanded={!!more} aria-controls="more-options" onClick={() => setMore(!more)}>
+              {t('groupMore')}
+              <svg viewBox="0 0 12 12" aria-hidden="true">
+                <path d="M3 4.5l3 3 3-3" />
+              </svg>
+            </button>
+          </h2>
+          <div id="more-options" className="card" hidden={!more}>
+            {MORE.map(row)}
+          </div>
+        </section>
+
+        <MutedWords words={settings.mutedWords} count={counts?.mutedWord} onAdd={addWord} onRemove={removeWord} />
+
+        <div className="card reveal">
+          <SwitchRow
+            id="reveal"
+            label={t('reveal')}
+            hint={t('revealHint')}
+            checked={settings.revealHidden}
+            onChange={(revealHidden) => update({ revealHidden })}
+          />
+        </div>
+
+        <nav className="links">
+          <a href={FRIENDS_URL} target="_blank" rel="noreferrer">
+            {t('friendsFeed')}
+          </a>
+          <a href={REPORT_URL} target="_blank" rel="noreferrer">
+            {t('reportAd')}
+          </a>
+        </nav>
+
+        <Total count={stats?.allTime} since={stats?.since} />
+      </main>
+
+      {failed && (
+        <p role="alert" className="toast">
+          {t('saveFailed')}
+        </p>
+      )}
+    </div>
+  );
+}

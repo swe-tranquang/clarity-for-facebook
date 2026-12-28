@@ -1,25 +1,115 @@
-/**
- * Clarity for Facebook - Post visibility CSS
- * Uses smooth transition for hiding to minimize visual disruption
- */
-
-/* Hidden posts - smooth fade out then display none */
-.clarity-hidden {
-  opacity: 0 !important;
-  max-height: 0 !important;
-  overflow: hidden !important;
-  margin: 0 !important;
-  padding: 0 !important;
-  pointer-events: none !important;
-  transition: opacity 0.15s ease-out, max-height 0.15s ease-out !important;
-}
-
-/* After transition, completely remove from layout */
-.clarity-hidden[data-clarity-removed='true'] {
+html[data-clarity-enabled]:not([data-clarity-reveal]) [data-clarity]:not([data-clarity="blank"]) {
   display: none !important;
 }
 
-/* Approved posts - ensure they're visible */
-.clarity-approved {
-  opacity: 1 !important;
+html[data-clarity-enabled]:not([data-clarity-reveal]) [data-clarity="blank"] {
+  visibility: hidden !important;
+}
+
+html[data-clarity-enabled][data-clarity-reveal] [data-clarity] {
+  opacity: 0.45;
+  outline: 2px dashed #5ba6ff;
+  outline-offset: -2px;
+}
+
+/* On /reel/ pages the side menu is the viewer's own, so only the top bar loses its link there. */
+html[data-clarity-hide~="reels"]:not([data-clarity-reveal]) [role="banner"] :is(
+  a[href="/reel/"],
+  a[href^="/reel/?"],
+  a[href="https://www.facebook.com/reel/"],
+  a[href^="https://www.facebook.com/reel/?"]
+),
+html[data-clarity-hide~="reels"]:not([data-clarity-reveal]) [role="banner"] li:not(:has(li)):has(:is(
+  a[href="/reel/"],
+  a[href^="/reel/?"],
+  a[href="https://www.facebook.com/reel/"],
+  a[href^="https://www.facebook.com/reel/?"]
+)),
+html[data-clarity-hide~="reels"]:not([data-clarity-reveal]):not([data-clarity-reels-page]) [role="navigation"] :is(
+  a[href="/reel/"],
+  a[href^="/reel/?"],
+  a[href="https://www.facebook.com/reel/"],
+  a[href^="https://www.facebook.com/reel/?"]
+),
+html[data-clarity-hide~="reels"]:not([data-clarity-reveal]):not([data-clarity-reels-page]) [role="navigation"] li:not(:has(li)):has(:is(
+  a[href="/reel/"],
+  a[href^="/reel/?"],
+  a[href="https://www.facebook.com/reel/"],
+  a[href^="https://www.facebook.com/reel/?"]
+)) {
+  display: none !important;
+}
+
+html[data-clarity-hide~="requests"]:not([data-clarity-reveal]) :is([role="navigation"], [role="banner"]) :is(
+  a[href="/friends/requests/"],
+  a[href^="/friends/requests/?"],
+  a[href="https://www.facebook.com/friends/requests/"],
+  a[href^="https://www.facebook.com/friends/requests/?"]
+),
+html[data-clarity-hide~="requests"]:not([data-clarity-reveal]) :is([role="navigation"], [role="banner"]) li:not(:has(li)):has(:is(
+  a[href="/friends/requests/"],
+  a[href^="/friends/requests/?"],
+  a[href="https://www.facebook.com/friends/requests/"],
+  a[href^="https://www.facebook.com/friends/requests/?"]
+)) {
+  display: none !important;
+}
+
+html[data-clarity-hide~="suggestions"]:not([data-clarity-reveal]) :is([role="navigation"], [role="banner"]) :is(
+  a[href="/friends/suggestions/"],
+  a[href^="/friends/suggestions/?"],
+  a[href="https://www.facebook.com/friends/suggestions/"],
+  a[href^="https://www.facebook.com/friends/suggestions/?"]
+),
+html[data-clarity-hide~="suggestions"]:not([data-clarity-reveal]) :is([role="navigation"], [role="banner"]) li:not(:has(li)):has(:is(
+  a[href="/friends/suggestions/"],
+  a[href^="/friends/suggestions/?"],
+  a[href="https://www.facebook.com/friends/suggestions/"],
+  a[href^="https://www.facebook.com/friends/suggestions/?"]
+)) {
+  display: none !important;
+}
+
+/* Meta AI shortcuts, told by where they lead. */
+html[data-clarity-hide~="metaai"]:not([data-clarity-reveal]) :is([role="navigation"], [role="banner"]) :is(
+  a[href^="https://l.facebook.com/l.php"][href*="u=https%3A%2F%2Fmeta.ai%2F" i],
+  a[href^="https://l.facebook.com/l.php"][href*="u=https%3A%2F%2Fmeta.ai%3F" i],
+  a[href^="https://l.facebook.com/l.php"][href*="u=https%3A%2F%2Fmeta.ai&" i],
+  a[href^="https://l.facebook.com/l.php"][href$="u=https%3A%2F%2Fmeta.ai" i],
+  a[href="https://meta.ai" i],
+  a[href^="https://meta.ai/" i],
+  a[href^="https://l.facebook.com/l.php"][href*="u=https%3A%2F%2Fwww.meta.ai%2F" i],
+  a[href^="https://l.facebook.com/l.php"][href*="u=https%3A%2F%2Fwww.meta.ai%3F" i],
+  a[href^="https://l.facebook.com/l.php"][href*="u=https%3A%2F%2Fwww.meta.ai&" i],
+  a[href^="https://l.facebook.com/l.php"][href$="u=https%3A%2F%2Fwww.meta.ai" i],
+  a[href="https://www.meta.ai" i],
+  a[href^="https://www.meta.ai/" i]
+),
+html[data-clarity-hide~="metaai"]:not([data-clarity-reveal]) :is([role="navigation"], [role="banner"]) li:not(:has(li)):has(:is(
+  a[href^="https://l.facebook.com/l.php"][href*="u=https%3A%2F%2Fmeta.ai%2F" i],
+  a[href^="https://l.facebook.com/l.php"][href*="u=https%3A%2F%2Fmeta.ai%3F" i],
+  a[href^="https://l.facebook.com/l.php"][href*="u=https%3A%2F%2Fmeta.ai&" i],
+  a[href^="https://l.facebook.com/l.php"][href$="u=https%3A%2F%2Fmeta.ai" i],
+  a[href="https://meta.ai" i],
+  a[href^="https://meta.ai/" i],
+  a[href^="https://l.facebook.com/l.php"][href*="u=https%3A%2F%2Fwww.meta.ai%2F" i],
+  a[href^="https://l.facebook.com/l.php"][href*="u=https%3A%2F%2Fwww.meta.ai%3F" i],
+  a[href^="https://l.facebook.com/l.php"][href*="u=https%3A%2F%2Fwww.meta.ai&" i],
+  a[href^="https://l.facebook.com/l.php"][href$="u=https%3A%2F%2Fwww.meta.ai" i],
+  a[href="https://www.meta.ai" i],
+  a[href^="https://www.meta.ai/" i]
+)) {
+  display: none !important;
+}
+
+/* Held back until judged; the animation shows it even if the script dies. Not `visibility`: detection reads that, and it is inherited. */
+html[data-clarity-loading] [role="main"] {
+  opacity: 0;
+  animation: clarity-show 0s 300ms forwards;
+}
+
+@keyframes clarity-show {
+  to {
+    opacity: 1;
+  }
 }

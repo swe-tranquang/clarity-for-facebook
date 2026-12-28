@@ -1,0 +1,227 @@
+{
+  "extName": {
+    "message": "Clarity for Facebook: Hapus Iklan & Reels"
+  },
+  "extDescription": {
+    "message": "Sembunyikan iklan, saran, Reels, dan grup yang belum diikuti di Facebook agar teman lebih terlihat."
+  },
+  "langCode": {
+    "message": "id"
+  },
+  "textDirection": {
+    "message": "ltr"
+  },
+  "masterLabel": {
+    "message": "Bersihkan beranda"
+  },
+  "on": {
+    "message": "Aktif"
+  },
+  "off": {
+    "message": "Nonaktif"
+  },
+  "hiddenOne": {
+    "message": "item disembunyikan di halaman ini"
+  },
+  "hiddenOther": {
+    "message": "item disembunyikan di halaman ini"
+  },
+  "offStatus": {
+    "message": "Tidak ada yang disembunyikan."
+  },
+  "nothingYet": {
+    "message": "Belum ada yang disembunyikan di halaman ini."
+  },
+  "notFacebook": {
+    "message": "Jumlah muncul di tab Facebook. Sudah di sana? Muat ulang halaman."
+  },
+  "openFacebook": {
+    "message": "Buka Facebook"
+  },
+  "groupAds": {
+    "message": "Iklan"
+  },
+  "sponsored": {
+    "message": "Postingan bersponsor"
+  },
+  "rightColumn": {
+    "message": "Iklan di kolom kanan"
+  },
+  "marketplace": {
+    "message": "Iklan Marketplace"
+  },
+  "searchAds": {
+    "message": "Iklan di hasil pencarian"
+  },
+  "suggested": {
+    "message": "Postingan yang disarankan"
+  },
+  "people": {
+    "message": "Orang yang mungkin Anda kenal"
+  },
+  "groups": {
+    "message": "Saran grup"
+  },
+  "stories": {
+    "message": "Cerita"
+  },
+  "reels": {
+    "message": "Reels di beranda dan menu"
+  },
+  "beta": {
+    "message": "Beta"
+  },
+  "betaHint": {
+    "message": "Masih diuji, mungkin ada yang terlewat."
+  },
+  "mutedTitle": {
+    "message": "Kata yang dibisukan"
+  },
+  "mutedHint": {
+    "message": "Postingan yang berisi kata ini disembunyikan."
+  },
+  "mutedPlaceholder": {
+    "message": "Kata atau frasa"
+  },
+  "add": {
+    "message": "Tambah"
+  },
+  "removeWord": {
+    "message": "Hapus “$1”"
+  },
+  "reveal": {
+    "message": "Tampilkan yang disembunyikan"
+  },
+  "revealHint": {
+    "message": "Tampil pudar dengan garis tepi."
+  },
+  "friendsFeed": {
+    "message": "Kabar teman"
+  },
+  "reportAd": {
+    "message": "Laporkan iklan yang lolos"
+  },
+  "settings": {
+    "message": "Setelan"
+  },
+  "back": {
+    "message": "Kembali"
+  },
+  "exportSettings": {
+    "message": "Ekspor setelan"
+  },
+  "importSettings": {
+    "message": "Impor setelan"
+  },
+  "resetSettings": {
+    "message": "Kembalikan ke default"
+  },
+  "resetQuestion": {
+    "message": "Atur ulang semua setelan, kata yang dibisukan, dan jumlah total yang disembunyikan?"
+  },
+  "reset": {
+    "message": "Atur ulang"
+  },
+  "cancel": {
+    "message": "Batal"
+  },
+  "exported": {
+    "message": "Setelan diekspor."
+  },
+  "exportFailed": {
+    "message": "Gagal mengekspor. Coba lagi."
+  },
+  "imported": {
+    "message": "Setelan diimpor."
+  },
+  "importFailed": {
+    "message": "Gagal mengimpor. Pilih berkas setelan Clarity."
+  },
+  "resetDone": {
+    "message": "Setelan dikembalikan."
+  },
+  "saveFailed": {
+    "message": "Perubahan gagal disimpan. Coba lagi."
+  },
+  "syncNote": {
+    "message": "Setelan dapat disinkronkan lewat akun browser Anda."
+  },
+  "notAffiliated": {
+    "message": "Tidak berafiliasi dengan Meta."
+  },
+  "version": {
+    "message": "Versi $1"
+  },
+  "sourceCode": {
+    "message": "Kode sumber"
+  },
+  "groupFeed": {
+    "message": "Beranda"
+  },
+  "groupGroups": {
+    "message": "Grup"
+  },
+  "groupFriends": {
+    "message": "Teman"
+  },
+  "groupReels": {
+    "message": "Reels"
+  },
+  "unjoinedGroups": {
+    "message": "Postingan dari grup yang belum Anda ikuti"
+  },
+  "friendRequests": {
+    "message": "Permintaan pertemanan"
+  },
+  "blockReels": {
+    "message": "Blokir halaman Reels"
+  },
+  "blockReelsHint": {
+    "message": "Anda tetap bisa memilih menonton satu."
+  },
+  "reelsBlocked": {
+    "message": "Clarity memblokir halaman Reels."
+  },
+  "reelsWatchOne": {
+    "message": "Tonton yang ini"
+  },
+  "reelsGoHome": {
+    "message": "Ke beranda"
+  },
+  "retrying": {
+    "message": "Setelan tidak terbaca. Mencoba lagi…"
+  },
+  "groupMore": {
+    "message": "Lainnya"
+  },
+  "cleanLinks": {
+    "message": "Buka tautan langsung"
+  },
+  "cleanLinksHint": {
+    "message": "Tanpa pengalihan dan pelacakan Facebook, juga tanpa peringatan tautan berbahaya."
+  },
+  "metaAI": {
+    "message": "Pintasan Meta AI"
+  },
+  "allTime": {
+    "message": "$1 disembunyikan sejak $2"
+  },
+  "languageNote": {
+    "message": "Iklan mungkin tidak dikenali dalam bahasa halaman ini."
+  },
+  "appName": {
+    "message": "Clarity for Facebook"
+  },
+  "supportProject": {
+    "message": "Dukung proyek ini"
+  },
+  "rateClarity": {
+    "message": "Beri nilai Clarity"
+  },
+  "ratePrompt": {
+    "message": "Clarity sudah menyembunyikan $1 item untuk Anda. Mau memberi nilai?"
+  },
+  "noThanks": {
+    "message": "Tidak, terima kasih"
+  }
+}

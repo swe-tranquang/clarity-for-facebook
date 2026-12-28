@@ -1,6 +1,6 @@
 {
   "name": "clarity-for-facebook",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "A cross-platform browser extension to clean up your Facebook feed by filtering unwanted content",
   "author": "swe-tranquang",
   "license": "MIT",
@@ -24,22 +24,21 @@
     "clean:dist": "rimraf dist",
     "clean:builds": "rimraf builds",
     "type-check": "tsc --noEmit",
-    "lint": "eslint src --ext .ts,.tsx",
-    "lint:fix": "eslint src --ext .ts,.tsx --fix",
-    "test:chrome": "npm run build:chrome && node scripts/test-load.js chrome",
-    "test:firefox": "npm run build:firefox && node scripts/test-load.js firefox",
-    "test:edge": "npm run build:edge && node scripts/test-load.js edge"
+    "lint": "eslint src tests --ext .ts,.tsx",
+    "lint:fix": "eslint src tests --ext .ts,.tsx --fix",
+    "test": "vitest run",
+    "test:e2e": "playwright test",
+    "lint:firefox": "web-ext lint --source-dir dist/firefox",
+    "test:perf": "PERF=1 playwright test perf --workers=1",
+    "test:monkey": "node tests/monkey/run.mjs"
   },
   "dependencies": {
-    "react": "^18.2.0",
-    "react-dom": "^18.2.0",
+    "preact": "^11.3.0",
     "webextension-polyfill": "^0.10.0"
   },
   "devDependencies": {
-    "@types/chrome": "^0.0.258",
+    "@playwright/test": "^1.66.1",
     "@types/node": "^20.10.0",
-    "@types/react": "^18.2.48",
-    "@types/react-dom": "^18.2.18",
     "@types/webextension-polyfill": "^0.10.7",
     "@typescript-eslint/eslint-plugin": "^6.19.0",
     "@typescript-eslint/parser": "^6.19.0",
@@ -52,14 +51,16 @@
     "eslint-plugin-react": "^7.33.2",
     "eslint-plugin-react-hooks": "^4.6.0",
     "html-webpack-plugin": "^5.6.0",
+    "jsdom": "^26.1.0",
     "mini-css-extract-plugin": "^2.7.7",
     "postcss": "^8.4.33",
     "postcss-loader": "^8.0.0",
     "rimraf": "^5.0.5",
-    "style-loader": "^3.3.4",
     "tailwindcss": "^3.4.1",
     "ts-loader": "^9.5.1",
     "typescript": "^5.3.3",
+    "vitest": "^3.2.7",
+    "web-ext": "^10.10.0",
     "webpack": "^5.89.0",
     "webpack-cli": "^5.1.4"
   }

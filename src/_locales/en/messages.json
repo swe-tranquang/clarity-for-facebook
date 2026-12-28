@@ -1,0 +1,227 @@
+{
+  "extName": {
+    "message": "Clarity for Facebook: Hide Ads & Reels"
+  },
+  "extDescription": {
+    "message": "Hide ads, suggested posts, Reels and groups you haven’t joined on Facebook, so you see more from your friends."
+  },
+  "langCode": {
+    "message": "en"
+  },
+  "textDirection": {
+    "message": "ltr"
+  },
+  "masterLabel": {
+    "message": "Clean my feed"
+  },
+  "on": {
+    "message": "On"
+  },
+  "off": {
+    "message": "Off"
+  },
+  "hiddenOne": {
+    "message": "hidden on this page"
+  },
+  "hiddenOther": {
+    "message": "hidden on this page"
+  },
+  "offStatus": {
+    "message": "Nothing is being hidden."
+  },
+  "nothingYet": {
+    "message": "Nothing hidden on this page yet."
+  },
+  "notFacebook": {
+    "message": "Counts show on Facebook tabs. Already there? Reload the page."
+  },
+  "openFacebook": {
+    "message": "Open Facebook"
+  },
+  "groupAds": {
+    "message": "Ads"
+  },
+  "sponsored": {
+    "message": "Sponsored posts"
+  },
+  "rightColumn": {
+    "message": "Right column ads"
+  },
+  "marketplace": {
+    "message": "Marketplace ads"
+  },
+  "searchAds": {
+    "message": "Ads in search results"
+  },
+  "suggested": {
+    "message": "Suggested posts"
+  },
+  "people": {
+    "message": "People you may know"
+  },
+  "groups": {
+    "message": "Group suggestions"
+  },
+  "stories": {
+    "message": "Stories"
+  },
+  "reels": {
+    "message": "Reels in feeds and menus"
+  },
+  "beta": {
+    "message": "Beta"
+  },
+  "betaHint": {
+    "message": "Still being tested. It may miss some."
+  },
+  "mutedTitle": {
+    "message": "Muted words"
+  },
+  "mutedHint": {
+    "message": "Posts containing these words are hidden."
+  },
+  "mutedPlaceholder": {
+    "message": "Word or phrase"
+  },
+  "add": {
+    "message": "Add"
+  },
+  "removeWord": {
+    "message": "Remove “$1”"
+  },
+  "reveal": {
+    "message": "Show what was hidden"
+  },
+  "revealHint": {
+    "message": "It appears faded, with an outline."
+  },
+  "friendsFeed": {
+    "message": "Friends feed"
+  },
+  "reportAd": {
+    "message": "Report a missed ad"
+  },
+  "settings": {
+    "message": "Settings"
+  },
+  "back": {
+    "message": "Back"
+  },
+  "exportSettings": {
+    "message": "Export settings"
+  },
+  "importSettings": {
+    "message": "Import settings"
+  },
+  "resetSettings": {
+    "message": "Reset to defaults"
+  },
+  "resetQuestion": {
+    "message": "Reset all settings, muted words and the total hidden count?"
+  },
+  "reset": {
+    "message": "Reset"
+  },
+  "cancel": {
+    "message": "Cancel"
+  },
+  "exported": {
+    "message": "Settings exported."
+  },
+  "exportFailed": {
+    "message": "Couldn’t export. Try again."
+  },
+  "imported": {
+    "message": "Settings imported."
+  },
+  "importFailed": {
+    "message": "Couldn’t import. Choose a Clarity settings file."
+  },
+  "resetDone": {
+    "message": "Settings reset."
+  },
+  "saveFailed": {
+    "message": "Couldn’t save that change. Try again."
+  },
+  "syncNote": {
+    "message": "Settings may sync through your browser account."
+  },
+  "notAffiliated": {
+    "message": "Not affiliated with Meta."
+  },
+  "version": {
+    "message": "Version $1"
+  },
+  "sourceCode": {
+    "message": "Source code"
+  },
+  "groupFeed": {
+    "message": "Feed"
+  },
+  "groupGroups": {
+    "message": "Groups"
+  },
+  "groupFriends": {
+    "message": "Friends"
+  },
+  "groupReels": {
+    "message": "Reels"
+  },
+  "unjoinedGroups": {
+    "message": "Posts from groups you haven’t joined"
+  },
+  "friendRequests": {
+    "message": "Friend requests"
+  },
+  "blockReels": {
+    "message": "Block the Reels page"
+  },
+  "blockReelsHint": {
+    "message": "You can still choose to watch one."
+  },
+  "reelsBlocked": {
+    "message": "Clarity has blocked the Reels page."
+  },
+  "reelsWatchOne": {
+    "message": "Watch this one"
+  },
+  "reelsGoHome": {
+    "message": "Go to home"
+  },
+  "retrying": {
+    "message": "Couldn’t read your settings. Trying again…"
+  },
+  "groupMore": {
+    "message": "More"
+  },
+  "cleanLinks": {
+    "message": "Open links directly"
+  },
+  "cleanLinksHint": {
+    "message": "No Facebook redirect or tracking, and no warning page for dangerous links."
+  },
+  "metaAI": {
+    "message": "Meta AI shortcuts"
+  },
+  "allTime": {
+    "message": "$1 hidden since $2"
+  },
+  "languageNote": {
+    "message": "Ads may not be recognised in this page’s language."
+  },
+  "appName": {
+    "message": "Clarity for Facebook"
+  },
+  "supportProject": {
+    "message": "Support this project"
+  },
+  "rateClarity": {
+    "message": "Rate Clarity"
+  },
+  "ratePrompt": {
+    "message": "Clarity has hidden $1 items for you. Would you rate it?"
+  },
+  "noThanks": {
+    "message": "No thanks"
+  }
+}

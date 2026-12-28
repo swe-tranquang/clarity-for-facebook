@@ -1,0 +1,227 @@
+{
+  "extName": {
+    "message": "Clarity for Facebook：隱藏廣告和 Reels"
+  },
+  "extDescription": {
+    "message": "隱藏 Facebook 上的廣告、推薦貼文、Reels 和未加入社團的內容，多看看朋友的動態。"
+  },
+  "langCode": {
+    "message": "zh-TW"
+  },
+  "textDirection": {
+    "message": "ltr"
+  },
+  "masterLabel": {
+    "message": "清理動態消息"
+  },
+  "on": {
+    "message": "已開啟"
+  },
+  "off": {
+    "message": "已關閉"
+  },
+  "hiddenOne": {
+    "message": "則內容已在本頁隱藏"
+  },
+  "hiddenOther": {
+    "message": "則內容已在本頁隱藏"
+  },
+  "offStatus": {
+    "message": "目前不會隱藏任何內容。"
+  },
+  "nothingYet": {
+    "message": "本頁還沒有隱藏任何內容。"
+  },
+  "notFacebook": {
+    "message": "在 Facebook 分頁上才會顯示數量。已經在了？請重新整理頁面。"
+  },
+  "openFacebook": {
+    "message": "開啟 Facebook"
+  },
+  "groupAds": {
+    "message": "廣告"
+  },
+  "sponsored": {
+    "message": "贊助貼文"
+  },
+  "rightColumn": {
+    "message": "右側欄廣告"
+  },
+  "marketplace": {
+    "message": "Marketplace 廣告"
+  },
+  "searchAds": {
+    "message": "搜尋結果中的廣告"
+  },
+  "suggested": {
+    "message": "為你推薦的貼文"
+  },
+  "people": {
+    "message": "你可能認識的朋友"
+  },
+  "groups": {
+    "message": "推薦社團"
+  },
+  "stories": {
+    "message": "限時動態"
+  },
+  "reels": {
+    "message": "動態消息和選單中的 Reels"
+  },
+  "beta": {
+    "message": "測試版"
+  },
+  "betaHint": {
+    "message": "仍在測試，可能會有遺漏。"
+  },
+  "mutedTitle": {
+    "message": "靜音字詞"
+  },
+  "mutedHint": {
+    "message": "包含這些字詞的貼文會被隱藏。"
+  },
+  "mutedPlaceholder": {
+    "message": "字詞或片語"
+  },
+  "add": {
+    "message": "新增"
+  },
+  "removeWord": {
+    "message": "移除「$1」"
+  },
+  "reveal": {
+    "message": "顯示已隱藏的內容"
+  },
+  "revealHint": {
+    "message": "以淡化並加框的樣式顯示。"
+  },
+  "friendsFeed": {
+    "message": "朋友動態消息"
+  },
+  "reportAd": {
+    "message": "回報漏掉的廣告"
+  },
+  "settings": {
+    "message": "設定"
+  },
+  "back": {
+    "message": "返回"
+  },
+  "exportSettings": {
+    "message": "匯出設定"
+  },
+  "importSettings": {
+    "message": "匯入設定"
+  },
+  "resetSettings": {
+    "message": "還原預設值"
+  },
+  "resetQuestion": {
+    "message": "要重設所有設定、靜音字詞和累計隱藏數量嗎？"
+  },
+  "reset": {
+    "message": "重設"
+  },
+  "cancel": {
+    "message": "取消"
+  },
+  "exported": {
+    "message": "設定已匯出。"
+  },
+  "exportFailed": {
+    "message": "匯出失敗，請再試一次。"
+  },
+  "imported": {
+    "message": "設定已匯入。"
+  },
+  "importFailed": {
+    "message": "匯入失敗，請選擇 Clarity 的設定檔。"
+  },
+  "resetDone": {
+    "message": "已還原預設值。"
+  },
+  "saveFailed": {
+    "message": "無法儲存變更，請再試一次。"
+  },
+  "syncNote": {
+    "message": "設定可能會透過瀏覽器帳戶同步。"
+  },
+  "notAffiliated": {
+    "message": "與 Meta 無關聯。"
+  },
+  "version": {
+    "message": "版本 $1"
+  },
+  "sourceCode": {
+    "message": "原始碼"
+  },
+  "groupFeed": {
+    "message": "動態消息"
+  },
+  "groupGroups": {
+    "message": "社團"
+  },
+  "groupFriends": {
+    "message": "朋友"
+  },
+  "groupReels": {
+    "message": "Reels"
+  },
+  "unjoinedGroups": {
+    "message": "未加入社團的貼文"
+  },
+  "friendRequests": {
+    "message": "交友邀請"
+  },
+  "blockReels": {
+    "message": "封鎖 Reels 頁面"
+  },
+  "blockReelsHint": {
+    "message": "仍可選擇觀看單一影片。"
+  },
+  "reelsBlocked": {
+    "message": "Clarity 已封鎖 Reels 頁面。"
+  },
+  "reelsWatchOne": {
+    "message": "觀看這部影片"
+  },
+  "reelsGoHome": {
+    "message": "返回首頁"
+  },
+  "retrying": {
+    "message": "無法讀取設定，正在重試…"
+  },
+  "groupMore": {
+    "message": "更多"
+  },
+  "cleanLinks": {
+    "message": "直接開啟連結"
+  },
+  "cleanLinksHint": {
+    "message": "略過 Facebook 的轉址與追蹤，也不再顯示危險連結警告頁。"
+  },
+  "metaAI": {
+    "message": "Meta AI 捷徑"
+  },
+  "allTime": {
+    "message": "自 $2 起已隱藏 $1 則"
+  },
+  "languageNote": {
+    "message": "本頁語言下可能無法辨識廣告。"
+  },
+  "appName": {
+    "message": "Clarity for Facebook"
+  },
+  "supportProject": {
+    "message": "支持本專案"
+  },
+  "rateClarity": {
+    "message": "為 Clarity 評分"
+  },
+  "ratePrompt": {
+    "message": "Clarity 已為你隱藏 $1 則內容。願意給它評分嗎？"
+  },
+  "noThanks": {
+    "message": "不了，謝謝"
+  }
+}

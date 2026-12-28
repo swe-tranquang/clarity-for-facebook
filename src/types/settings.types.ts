@@ -1,57 +1,47 @@
-export type FeatureKey =
-  | 'cleanMode'
+export type FilterKey =
   | 'removeStories'
   | 'removeReels'
   | 'removeSponsored'
   | 'removeSuggested'
+  | 'removePeopleYouMayKnow'
+  | 'removeGroupSuggestions'
   | 'removeMarketplace'
   | 'removeSearchAds'
-  | 'removePeopleYouMayKnow'
-  | 'removeGroupSuggestions';
+  | 'removeRightColumnAds'
+  | 'removeUnjoinedGroups'
+  | 'removeFriendRequests'
+  | 'blockReelsPage'
+  | 'hideMetaAI'
+  | 'cleanLinks';
 
-export interface Feature {
-  key: FeatureKey;
-  label: string;
-  description: string;
-  enabled: boolean;
-}
+export type FeatureKey = 'cleanMode' | FilterKey;
 
-export interface ExtensionSettings {
-  cleanMode: boolean;
-  removeStories: boolean;
-  removeReels: boolean;
-  removeSponsored: boolean;
-  removeSuggested: boolean;
-  removeMarketplace: boolean;
-  removeSearchAds: boolean;
-  removePeopleYouMayKnow: boolean;
-  removeGroupSuggestions: boolean;
+export type HiddenReason = FilterKey | 'mutedWord';
+
+export type ExtensionSettings = Record<FeatureKey, boolean> & {
+  revealHidden: boolean;
+  mutedWords: string[];
   lastUpdated: number;
-}
+};
 
-export enum MessageType {
-  SETTINGS_UPDATED = 'SETTINGS_UPDATED',
-  GET_SETTINGS = 'GET_SETTINGS',
-  EXPORT_SETTINGS = 'EXPORT_SETTINGS',
-  IMPORT_SETTINGS = 'IMPORT_SETTINGS',
-  RESET_SETTINGS = 'RESET_SETTINGS',
-}
-
-export interface ExtensionMessage<T = unknown> {
-  type: MessageType;
-  payload?: T;
-}
-
-export interface FilterStats {
-  reelsRemoved: number;
-  sponsoredRemoved: number;
-  suggestedRemoved: number;
-  totalRemoved: number;
-  lastReset: number;
-}
+export type HiddenCounts = Partial<Record<HiddenReason, number>>;
 
 export interface ExportData {
   version: string;
   exportDate: number;
   settings: ExtensionSettings;
+}
+
+/** popup -> content script, answered with TabStats */
+export const GET_STATS = 'GET_STATS';
+
+export interface TabStats {
+  counts: HiddenCounts;
+  total: number;
+  feedFound: boolean;
+  /** Units hidden on this device since `since` (ms since the epoch). */
+  allTime: number;
+  since: number;
+  /** False when the page's language has no word for "Ad", so ads may be missed. */
+  languageSupported: boolean;
 }

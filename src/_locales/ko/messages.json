@@ -1,0 +1,227 @@
+{
+  "extName": {
+    "message": "Clarity for Facebook: 광고·릴스 숨기기"
+  },
+  "extDescription": {
+    "message": "Facebook의 광고, 추천 게시물, 릴스, 가입하지 않은 그룹 글을 숨기고 친구 소식에 집중하세요."
+  },
+  "langCode": {
+    "message": "ko"
+  },
+  "textDirection": {
+    "message": "ltr"
+  },
+  "masterLabel": {
+    "message": "피드 정리"
+  },
+  "on": {
+    "message": "켜짐"
+  },
+  "off": {
+    "message": "꺼짐"
+  },
+  "hiddenOne": {
+    "message": "개를 이 페이지에서 숨김"
+  },
+  "hiddenOther": {
+    "message": "개를 이 페이지에서 숨김"
+  },
+  "offStatus": {
+    "message": "지금은 아무것도 숨기지 않아요."
+  },
+  "nothingYet": {
+    "message": "이 페이지에서 아직 숨긴 항목이 없어요."
+  },
+  "notFacebook": {
+    "message": "숨긴 개수는 Facebook 탭에서 보여요. 이미 열려 있다면 새로고침하세요."
+  },
+  "openFacebook": {
+    "message": "Facebook 열기"
+  },
+  "groupAds": {
+    "message": "광고"
+  },
+  "sponsored": {
+    "message": "광고 게시물"
+  },
+  "rightColumn": {
+    "message": "오른쪽 열 광고"
+  },
+  "marketplace": {
+    "message": "Marketplace 광고"
+  },
+  "searchAds": {
+    "message": "검색 결과 광고"
+  },
+  "suggested": {
+    "message": "추천 게시물"
+  },
+  "people": {
+    "message": "알 수도 있는 사람"
+  },
+  "groups": {
+    "message": "추천 그룹"
+  },
+  "stories": {
+    "message": "스토리"
+  },
+  "reels": {
+    "message": "피드와 메뉴의 릴스"
+  },
+  "beta": {
+    "message": "베타"
+  },
+  "betaHint": {
+    "message": "테스트 중이라 일부를 놓칠 수 있어요."
+  },
+  "mutedTitle": {
+    "message": "뮤트한 단어"
+  },
+  "mutedHint": {
+    "message": "이 단어가 들어간 게시물은 숨겨져요."
+  },
+  "mutedPlaceholder": {
+    "message": "단어 또는 문구"
+  },
+  "add": {
+    "message": "추가"
+  },
+  "removeWord": {
+    "message": "‘$1’ 삭제"
+  },
+  "reveal": {
+    "message": "숨긴 항목 보기"
+  },
+  "revealHint": {
+    "message": "흐리게, 테두리와 함께 표시돼요."
+  },
+  "friendsFeed": {
+    "message": "친구 피드"
+  },
+  "reportAd": {
+    "message": "놓친 광고 신고"
+  },
+  "settings": {
+    "message": "설정"
+  },
+  "back": {
+    "message": "뒤로"
+  },
+  "exportSettings": {
+    "message": "설정 내보내기"
+  },
+  "importSettings": {
+    "message": "설정 가져오기"
+  },
+  "resetSettings": {
+    "message": "기본값으로 재설정"
+  },
+  "resetQuestion": {
+    "message": "모든 설정, 뮤트한 단어, 숨긴 항목의 누적 수를 재설정할까요?"
+  },
+  "reset": {
+    "message": "재설정"
+  },
+  "cancel": {
+    "message": "취소"
+  },
+  "exported": {
+    "message": "설정을 내보냈어요."
+  },
+  "exportFailed": {
+    "message": "내보내지 못했어요. 다시 시도하세요."
+  },
+  "imported": {
+    "message": "설정을 가져왔어요."
+  },
+  "importFailed": {
+    "message": "가져오지 못했어요. Clarity 설정 파일을 선택하세요."
+  },
+  "resetDone": {
+    "message": "설정을 재설정했어요."
+  },
+  "saveFailed": {
+    "message": "변경 사항을 저장하지 못했어요. 다시 시도하세요."
+  },
+  "syncNote": {
+    "message": "설정은 브라우저 계정을 통해 동기화될 수 있어요."
+  },
+  "notAffiliated": {
+    "message": "Meta와 관련이 없습니다."
+  },
+  "version": {
+    "message": "버전 $1"
+  },
+  "sourceCode": {
+    "message": "소스 코드"
+  },
+  "groupFeed": {
+    "message": "피드"
+  },
+  "groupGroups": {
+    "message": "그룹"
+  },
+  "groupFriends": {
+    "message": "친구"
+  },
+  "groupReels": {
+    "message": "릴스"
+  },
+  "unjoinedGroups": {
+    "message": "가입하지 않은 그룹의 게시물"
+  },
+  "friendRequests": {
+    "message": "친구 요청"
+  },
+  "blockReels": {
+    "message": "릴스 페이지 차단"
+  },
+  "blockReelsHint": {
+    "message": "원하면 하나만 볼 수도 있어요."
+  },
+  "reelsBlocked": {
+    "message": "Clarity가 릴스 페이지를 차단했어요."
+  },
+  "reelsWatchOne": {
+    "message": "이 영상만 보기"
+  },
+  "reelsGoHome": {
+    "message": "홈으로 가기"
+  },
+  "retrying": {
+    "message": "설정을 읽지 못했어요. 다시 시도 중…"
+  },
+  "groupMore": {
+    "message": "더보기"
+  },
+  "cleanLinks": {
+    "message": "링크 바로 열기"
+  },
+  "cleanLinksHint": {
+    "message": "Facebook의 경유와 추적을 건너뛰며, 위험한 링크 경고도 나오지 않아요."
+  },
+  "metaAI": {
+    "message": "Meta AI 바로가기"
+  },
+  "allTime": {
+    "message": "$2부터 $1개 숨김"
+  },
+  "languageNote": {
+    "message": "이 페이지의 언어에서는 광고를 못 알아볼 수 있어요."
+  },
+  "appName": {
+    "message": "Clarity for Facebook"
+  },
+  "supportProject": {
+    "message": "프로젝트 후원하기"
+  },
+  "rateClarity": {
+    "message": "Clarity 평가하기"
+  },
+  "ratePrompt": {
+    "message": "Clarity가 항목 $1개를 숨겨 드렸어요. 평가해 주시겠어요?"
+  },
+  "noThanks": {
+    "message": "괜찮아요"
+  }
+}
