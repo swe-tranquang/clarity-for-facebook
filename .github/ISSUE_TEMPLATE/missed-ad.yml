@@ -1,0 +1,36 @@
+name: An ad or post got through
+description: Something Clarity should have hidden is still there, or it hid something it should not
+labels: [bug]
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What happened?
+      options:
+        - An ad was not hidden
+        - A suggested post, Reel or group post was not hidden
+        - Something was hidden by mistake
+        - Something else
+    validations:
+      required: true
+  - type: input
+    id: language
+    attributes:
+      label: What language do you use Facebook in?
+      placeholder: English (US)
+    validations:
+      required: true
+  - type: input
+    id: browser
+    attributes:
+      label: Browser and Clarity version
+      placeholder: Firefox 146, Clarity 1.1.0
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Where was it, and what did you see?
+      description: For example home feed, Reels or Marketplace. A screenshot helps. Please cover names and faces first, because this page is public.
+    validations:
+      required: true
