@@ -1,6 +1,6 @@
 # Privacy Policy for Clarity for Facebook
 
-**Last Updated:** December 27, 2026
+**Last Updated:** January 1, 2027
 
 ## Overview
 
@@ -12,13 +12,13 @@ Clarity for Facebook is a browser extension that helps users customize their Fac
 
 ## Data Storage
 
-- Your settings, including any muted words you add, are saved with your browser's sync storage. If browser sync is on, your browser (for example Google, Microsoft or Mozilla) copies them to your other devices through your own account
+- Your settings, including any muted words you add, are saved with your browser's sync storage, along with the time you last changed them. If browser sync is on, your browser (for example Google, Microsoft or Mozilla) copies them to your other devices through your own account
 - The extension reads Facebook pages inside your browser only to decide what to hide. It does not save or send what it reads
-- A running total of hidden items and the date counting started are kept on this device only: just that number and date, plus a few random ids that stop a count being added twice, never synced or sent
+- A running total of hidden items is kept on this device only, never synced or sent: the number, the date counting started, the time you last reset it, and up to 200 random ids that stop a count being added twice
 - The rating request state is kept on this device only: how many times the popup has shown it (at most 3), or that you answered it
 - The extension has no servers and sends no data to anyone
 - No analytics or tracking tools are used
-- No browsing history or Facebook activity is recorded. Apart from your settings, the only things kept are the hidden total, its start date and the rating request state above
+- No browsing history or Facebook activity is recorded. Apart from your settings, the only things kept are the hidden total and its details, and the rating request state above
 
 ## Permissions Used
 
