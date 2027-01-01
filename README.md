@@ -1,10 +1,18 @@
 # Clarity for Facebook
 
-A browser extension for Chrome, Edge and Firefox that hides ads, suggestions and other clutter on facebook.com.
+![Clarity for Facebook: see your friends, not the ads](docs/images/banner.png)
 
-Not affiliated with Meta.
+A free browser extension that hides ads, suggested posts, Reels and other clutter on facebook.com, so you see more from your friends.
 
-<!-- TODO: before/after GIF -->
+**[Get it for Chrome](https://chromewebstore.google.com/detail/mokbmgenkjjhhgfckknjfcjekigpmhbm)** · **[Get it for Firefox](https://addons.mozilla.org/en-US/firefox/addon/clarity-for-facebook/)**
+
+On Edge, install it from the Chrome Web Store for now. The Edge Add-ons version is in review. Firefox needs version 140 or later.
+
+- **One switch** turns everything on or off, and every filter has its own
+- **Nothing is collected**: no account, no analytics, no server
+- **Two permissions**: storage for your settings, and facebook.com
+
+<img src="docs/images/before-after.png" alt="A feed before and after: the sponsored and suggested posts are gone" width="49%"> <img src="docs/images/popup.png" alt="The popup, with one main switch and a switch for each filter" width="49%">
 
 ## What it hides
 
@@ -21,7 +29,9 @@ Not affiliated with Meta.
 
 Things are hidden before they are drawn. A post that only turns out to be an ad while you are reading it is hidden after you scroll past, so the page does not move under you.
 
-Hidden posts stay on the page and can be shown again from the popup. Detection is best effort: Facebook changes its markup often, so some ads can slip through. If one does, please [open an issue](https://github.com/swe-tranquang/clarity-for-facebook/issues).
+Hidden posts stay on the page and can be shown again from the popup. Detection is best effort: Facebook changes its markup often, so some ads can slip through. If one does, please [tell me about it](https://github.com/swe-tranquang/clarity-for-facebook/issues/new/choose).
+
+It works in a desktop browser, not in the Facebook mobile app.
 
 ## Privacy
 
@@ -53,6 +63,12 @@ npm run build:all
 
 Labels for each language are in `src/constants/labels.ts`; add one entry to support another language. The detection logic is in `src/content/detect.ts`.
 
+## Help out
+
+The most useful thing you can send is an ad that got through: the language you use Facebook in and a screenshot with names covered. The words for "Ad" and "Sponsored" in many languages still need someone to check them on the real site. They are in `src/constants/labels.ts`.
+
 ## License
 
 MIT
+
+Not affiliated with Meta. Facebook is a trademark of Meta Platforms, Inc.
